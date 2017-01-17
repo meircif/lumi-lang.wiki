@@ -1,3 +1,3 @@
 Welcome to the mr-dev wiki!
 
-will be filled soon...
+See [[MR Language Goals and Preferences]] and [[MR Language Syntax]].
