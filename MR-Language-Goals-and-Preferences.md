@@ -15,7 +15,7 @@
 3. Modern, practical and convenient syntax.
 
 # Preferences
-* **Code generating**: MR compiler will initially generate C code. Other "modern machine language" codes may also be generated, such as: Java (for android and other devices), iOS (for apple devices), JavaScript (for web application), and more...
+* **Code generating**: MR compiler will initially generate **C code**. Other "modern machine language" codes may also be generated, such as: Java (for android and other devices), iOS (for apple devices), JavaScript (for web application), and more...
 * Strong typing
 * **OOP**: single inheritance + multiple interfaces (allow multiple inheritance?)
 * Exception-like error handling implemented with return values
