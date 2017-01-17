@@ -14,7 +14,9 @@ As the initial step, MR0 supports the minimum needed for a working compiler:
 1. only stack variables - no global or dynamic, defined with `var [Type] (optional expression)`, `owner` is parsed as `var`
 1. support `if (expression)`, `else`, `do` and `while (expression)`
 1. `for [var-name] in (expression)` will break if `[var-name]` is equal to `(expression)`, else incrementing `[var-name]`
+1. not supporting `switch` and `case`
 1. support functions, `out` parameters are generated as pointers, any other access type is ignored (but must exists)
+1. only supports full line comments (`# I am a full line comment`)
 1. each blocks must end with one non-indented empty line
 1. not supporting comment
 1. no OOP or structs
