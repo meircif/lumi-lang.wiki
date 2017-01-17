@@ -23,5 +23,5 @@ The iteration will roughly be:
 1. Write MR2 compiler with MR1, and so on...
 
 ### Temporary MR languages preferences
-[[MR0 Preferences]]
-[[MR1 Preferences]]
+1. [[MR0 Preferences]]
+1. [[MR1 Preferences]]
