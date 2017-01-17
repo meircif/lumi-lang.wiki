@@ -10,6 +10,6 @@
   - file must end with a newline
   - more as can be seen in the examples...
 
-* "Kebab" naming conventions (is possible due to the strict white-spacing):
+* "Kebab case" naming conventions (is possible due to the strict white-spacing):
 
   Everything is `lowercase-only-with-hyphens` except types that start with `One-uppercase-letter` and compile time constants that are `FULLY-UPPERCASE`.
