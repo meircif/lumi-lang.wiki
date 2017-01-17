@@ -9,13 +9,14 @@
   
 2. Allow writing of efficient code, suitable for real-time embedded:
 
-  Modern programming languages solve goal #1 by making everything dynamically allocated and garbage collected, but this is inefficient and unpredictable.
+  Modern programming languages solve goal #1 by making everything dynamically allocated and garbage collected, but this is inefficient and unpredictable.  
   MR will allow as much efficiency and freedom as possible, as long as goal #1 is not harmed.
   
 3. Modern, practical and convenient syntax.
 
 # Preferences
-* **Code generating**: MR compiler will initially generate **C code**. Other "modern machine language" codes may also be generated, such as: Java (for android and other devices), iOS (for apple devices), JavaScript (for web application), and more...
+* **Code generating**: MR compiler will initially generate **C code**.  
+  Other "modern machine language" codes may also be generated, such as: Java (for android and other devices), iOS (for apple devices), JavaScript (for web application), and more...
 * Strong typing
 * **OOP**: single inheritance + multiple interfaces (allow multiple inheritance?)
 * Exception-like error handling implemented with return values
