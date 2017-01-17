@@ -5,6 +5,9 @@ This repository is for developing the MR language syntax and compilers.
 
 ## The MR Language
 
+"MR" name was chosen because `.mr` extension was unused and it's sounds like a nickname some of my friend call me (Meir -> MR).  
+**A better name for the language is welcome...**
+
 See [[MR Language Goals and Preferences]] and [[MR Syntax]] to understand MR language.
 
 ## Compiler developing process
