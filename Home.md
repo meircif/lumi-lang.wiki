@@ -1,1 +1,23 @@
+#MR Language Development WIKI 
 Welcome to the mr-dev wiki!
+
+This repository is for developing the MR language syntax and compilers.
+
+### The MR Language
+
+See [[MR Language Goals and Preferences]] and [[MR Syntax]] to understand MR language.
+
+### Compiler developing process
+
+Mr language compiler developing is done in an iterative style, where in each step a compiler is written to a temporary MR language which is a partial (or different) syntax of the final MR language.
+
+These temporary MR languages are marked as "MR[number]" where "number is the iteration step number. "MR0" is the initial compiler temporary MR language, the next iteration will be MR1 and so on...
+
+Each compiler will be written in a temporary MR language and will be compiled into C. Note that each compiler can be written in MR[n] but compile Mr[m] code, where "m" can be different that "n".
+
+The iteration will roughly be:
+
+1. Write MR0 Python compiler
+1. Write MR0 compiler with MR0, and compile it to C using the Python MR0 compiler
+1. Write MR1 compiler with MR0, and compile it to C with the the MR0 compiler
+1. Write MR2 compiler with MR1, and so on...
