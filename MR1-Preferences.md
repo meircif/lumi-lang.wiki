@@ -3,7 +3,7 @@ Adding features that will make it easier to write more complex compilers:
 1. better references: `user` and `owner` are generated as pointers, `var String` now initialize a pointer to `String`
 1. basic classes: with only instance members
 1. better expression conversion to C: `=` to `==`, `:=` to `=` and `.` to `->`, `-` can be used instead of `minus`
-1. arrays support
+1. arrays support, get item by `[] Type var := arr[index]`
 1. update function declaration and call to `func name([params]): [out params]`
 1. functions can be called directly after `if` and `:=`, and will evaluate to the last output value
   * `if func-name([params]): [out params] ...`
