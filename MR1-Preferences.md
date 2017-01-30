@@ -9,4 +9,7 @@ Adding features that will make it easier to write more complex compilers:
   * `if func-name([params]): [out params] ...`
   * `[var] := func-name([params]): [out params] ...`
 1. comments are copied to C
+1. #include `mr.1.h` is generated
+1. all external C code is now in `mr.1.c`
+1. support for variable `argv` input parameter
 1. WIP...
