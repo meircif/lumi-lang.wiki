@@ -12,4 +12,5 @@ Adding features that will make it easier to write more complex compilers:
 1. #include `mr.1.h` is generated
 1. all external C code is now in `mr.1.c`
 1. support for variable `argv` input parameter
+1. basic error handling: `raise` will start an error (that will terminate the program for now...)
 1. WIP...
