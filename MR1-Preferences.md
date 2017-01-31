@@ -13,4 +13,10 @@ Adding features that will make it easier to write more complex compilers:
 1. all external C code is now in `mr.1.c`
 1. support for variable `argv` input parameter
 1. basic error handling: `raise` will start an error that will terminate the program while writing to `stderr` the function call trace (in the generate C code)
-1. WIP...
+1. system function are supported: TODO...
+1. more string function: TODO...
+1. for loops are now global and cannot be under `do` loops:
+```
+for n in [value]
+  # do stuff with n
+```
