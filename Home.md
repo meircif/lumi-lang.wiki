@@ -29,3 +29,4 @@ The iteration will roughly be:
 ### Temporary MR languages preferences
 1. [[MR0 Preferences]]
 1. [[MR1 Preferences]]
+1. [[MR2 Preferences]]
