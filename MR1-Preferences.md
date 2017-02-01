@@ -17,6 +17,7 @@ Adding features that will make it easier to write more complex compilers:
 1. variables and references are initialized with `(value)` (instead of ` := value`)
 1. support string splitting with `user String ref(some-string[start:length])` + added more string functions
 1. support array splitting with `user Array{Type} ref(some-array[start:length])`
+1. support function references with the `Func` type
 1. for loops are now global and cannot be under `do` loops:
 ```
 for n in [value]
