@@ -12,6 +12,7 @@ First compiler with state
 1. Array and String slicing anywhere
 1. Expression initialization
 1. Complex else-if expressions
+1. Error traceback now prints MR file information
 
 **Planned**
 
