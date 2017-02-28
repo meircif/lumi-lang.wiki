@@ -4,7 +4,7 @@ First compiler with state
 
 1. Blocks now not need to end in blank line
 1. Expressions can have multiple function calls
-1. Classes can now have methods, declared by `func` inside the class, `self` can be used inside
+1. Classes can now have methods, declared by `func inst` inside the class, `self` can be used inside
 1. All system functions changed to methods
 1. Correct handling of return values, `out` is removed
 1. Array indexing works anywhere with `[index]`, `[] <type>` is removed
@@ -13,9 +13,15 @@ First compiler with state
 1. Expression initialization
 1. Complex else-if expressions
 1. Error traceback now prints MR file information
+1. Inheritance: class3es can inherit from one base class
+1. Basic polymorphism: class can define `func dynamic` methods that will be overridden by inherited classes. But:
+  * a class without dynamic methods should be declared using `static` instead of `class`
+  * All `func dynamic` methods should have an implementation
+  * All inheriting classes **must** implement all dynamic methods of it's bases - and in the same **order**
+  * New dynamic methods must be added after the base class dynamic methods
+1. `return` is added to functions end automatically - no need to add it manually
 
 **Planned**
 
-1. polymorphism
 1. multiple files support
 1. WIP...
