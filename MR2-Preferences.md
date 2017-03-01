@@ -19,6 +19,8 @@ First compiler with state
   * All `func dynamic` methods should have an implementation
   * All inheriting classes **must** implement all dynamic methods of it's bases - and in the same **order**
   * New dynamic methods must be added after the base class dynamic methods
+1. References are automatically up-caste in simple assignment and function arguments
+1. Methods can be called directly by `[class-name].[meth-name]([self], ...)`
 1. `return` is added to functions end automatically - no need to add it manually
 1. Basic multiple file support: allow splitting of one file to multiple files - MR2 compiler can receive multiple files and treat them as one file in the given order. Generates C file for each file where the last one includes all others.
 1. WIP...
