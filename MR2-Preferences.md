@@ -23,4 +23,4 @@ First compiler with state
 1. Methods can be called directly by `[class-name].[meth-name]([self], ...)`
 1. `return` is added to functions end automatically - no need to add it manually
 1. Basic multiple file support: allow splitting of one file to multiple files - MR2 compiler can receive multiple files and treat them as one file in the given order. Generates C file for each file where the last one includes all others.
-1. WIP...
+1. Support empty references, set with `_` and test with `? [reference]`
