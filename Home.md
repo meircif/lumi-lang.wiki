@@ -26,8 +26,8 @@ The iteration will roughly be:
 1. Write MR1 compiler with MR0, and compile it to C with the the MR0 compiler
 1. Write MR2 compiler with MR1, and so on...
 
-### Temporary MR languages preferences
-1. [[MR0 Preferences]]
-1. [[MR1 Preferences]]
-1. [[MR2 Preferences]]
-1. [[MR3 Preferences]]
+### Temporary MR languages features
+1. [[MR0 Features]]
+1. [[MR1 Features]]
+1. [[MR2 Features]]
+1. [[MR3 Features]]
