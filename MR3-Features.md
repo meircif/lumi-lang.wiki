@@ -1,0 +1,7 @@
+Support features that allow writing code that will not change much in next MR steps.
+This will make long-term driven coding efficient, with design, documentation, code-review and tests.
+
+1. Support any order of decelerations - one can use stuff declared after it
+1. Support any kind of expression
+1. Prints clear syntax errors - with file and line of bad source code
+1. WIP ...
