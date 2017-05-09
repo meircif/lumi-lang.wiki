@@ -9,7 +9,7 @@ This repository is for developing the MR language syntax and compilers.
 
 **The final name of the language will probably be Lumi/Lumy/Lume.**
 
-See [[MR Language Goals and Preferences]] and [[MR Syntax]] to understand MR language.
+See [[MR Language Goals and Features]] and [[MR Syntax]] to understand MR language.
 
 ## Compiler developing process
 
