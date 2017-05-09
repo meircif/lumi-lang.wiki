@@ -14,7 +14,7 @@
   
 3. Modern, practical and convenient syntax.
 
-# Preferences
+# Features
 * **Code generating**: MR compiler will initially generate **C code**.  
   Other "modern machine language" codes may also be generated, such as: Java (for android and other devices), iOS (for apple devices), JavaScript (for web application), and more...
 * Strong typing
