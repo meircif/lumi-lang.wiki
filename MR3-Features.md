@@ -8,4 +8,5 @@ This will make long-term driven coding efficient, with design, documentation, co
 1. Object constructor / destructor
 1. Complex members (?)
 1. Multiple-lines expressions (?)
+1. Unit-tests support (?)
 1. WIP ...
