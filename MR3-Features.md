@@ -4,4 +4,6 @@ This will make long-term driven coding efficient, with design, documentation, co
 1. Support any order of decelerations - one can use stuff declared after it
 1. Support any kind of expression
 1. Prints clear syntax errors - with file and line of bad source code
+1. Documentation
+1. Object constructor / destructor
 1. WIP ...
