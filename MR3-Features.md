@@ -6,5 +6,6 @@ This will make long-term driven coding efficient, with design, documentation, co
 1. Prints clear syntax errors - with file and line of bad source code
 1. Documentation
 1. Object constructor / destructor
-1. Complex members?
+1. Complex members (?)
+1. Multiple-lines expressions (?)
 1. WIP ...
