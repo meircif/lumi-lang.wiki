@@ -7,6 +7,7 @@ This will make long-term driven coding efficient, with design, documentation, co
 1. Documentation
 1. Automatic object initialization
 1. Basic Generic types: `class Type-name{Generic-type-name}`
+1. New to a reference: `new Type in expression`
 1. Complex members (?)
 1. Multiple-lines expressions (?)
 1. Unit-tests support (?)
