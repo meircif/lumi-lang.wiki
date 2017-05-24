@@ -20,7 +20,7 @@ This will make long-term driven coding efficient, with design, documentation, co
   other-function(other parameters...)
   function-name(" in format string")
   ```
+1. Multiple-lines expressions
 1. Complex members (?)
-1. Multiple-lines expressions (?)
 1. Unit-tests support (?)
 1. WIP ...
