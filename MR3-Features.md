@@ -9,18 +9,18 @@ This will make long-term driven coding efficient, with design, documentation, co
 1. Basic Generic types: `class Type-name{Generic-type-name}`
 1. New to a reference: `new Type in expression`
 1. "Special" string formatting using `*`:
-  ```
-  * function-name("format string with {}, execute a line for each {} in format string")
+    ```
+    * function-name("format string with {}, execute a line for each {} in format string")
     some-function(some parameters...)
     other-function(other parameters...)
-  # is same as:
-  function-name("format string with ")
-  some-function(some parameters...)
-  function-name(", execute a line for each ")
-  other-function(other parameters...)
-  function-name(" in format string")
-  ```
-1. Multiple-lines expressions
+    # is same as:
+    function-name("format string with ")
+    some-function(some parameters...)
+    function-name(", execute a line for each ")
+    other-function(other parameters...)
+    function-name(" in format string")
+    ```
+1. Line braking in functions and expressions
 1. Complex members (?)
 1. Unit-tests support (?)
 1. WIP ...
