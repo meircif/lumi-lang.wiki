@@ -21,5 +21,12 @@ This will make long-term driven coding efficient, with design, documentation, co
     function-name(" in format string")
     ```
 1. Line braking in functions and expressions
-1. Unit-tests support (?)
+1. Basic Unit-tests support:
+    ```
+    test f-test-function-name()
+      assert condition
+    
+    mock f-mocked-function()
+      # override implementation
+    ```
 1. WIP ...
