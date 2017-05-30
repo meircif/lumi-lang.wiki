@@ -1,4 +1,4 @@
 Extend features
 
-1. Complex members (?)
-1. Anu depth of sub-typing
+1. Complex members
+1. Any depth of sub-typing
