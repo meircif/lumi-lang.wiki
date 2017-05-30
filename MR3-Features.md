@@ -11,8 +11,8 @@ This will make long-term driven coding efficient, with design, documentation, co
 1. "Special" string formatting using `*`:
     ```
     * function-name("format string with {}, execute a line for each {} in format string")
-    some-function(some parameters...)
-    other-function(other parameters...)
+      some-function(some parameters...)
+      other-function(other parameters...)
     # is same as:
     function-name("format string with ")
     some-function(some parameters...)
