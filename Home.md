@@ -22,8 +22,8 @@ Each compiler will be written in a temporary MR language and will be compiled in
 
 The iteration will roughly be:
 
-1. Write MR0 Python compiler
-1. Write MR0 compiler with MR0, and compile it to C using the Python MR0 compiler
+1. Write MR0 compiler with C
+1. Write MR0 compiler with MR0, and compile it to C using the C MR0 compiler
 1. Write MR1 compiler with MR0, and compile it to C with the the MR0 compiler
 1. Write MR2 compiler with MR1, and so on...
 
