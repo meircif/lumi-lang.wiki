@@ -25,8 +25,9 @@ This will make long-term driven coding efficient, with design, documentation, co
     ```
     test f-test-function-name()
       assert condition
+      assert-error expression
     
     mock f-mocked-function()
       # override implementation
     ```
-1. WIP ...
+1. Test zero division
