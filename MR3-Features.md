@@ -31,3 +31,4 @@ This will make long-term driven coding efficient, with design, documentation, co
       # override implementation
     ```
 1. Test zero division
+1. `native` is not supported
