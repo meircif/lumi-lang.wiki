@@ -18,7 +18,10 @@
 * **Code generating**: MR compiler will initially generate **C code**.  
   Other "modern machine language" codes may also be generated, such as: Java (for android and other devices), iOS (for apple devices), JavaScript (for web application), and more...
 * Strong typing
-* **OOP**: single inheritance + multiple interfaces (allow multiple inheritance?)
+* [[Adaptive memory management|Memory-management]] - allowing easy trade-of between flexibility and performance by the user
+* Flexible type system - allow any mix of structures and interfaces
 * Exception-like error handling implemented with return values
 * Strict coding conventions - all ML code should look the same
 * Built-in testing and mocking support - mock function and classes can be automatically generated for tests
+* Built-in documentation support
+* Built-in profiling
