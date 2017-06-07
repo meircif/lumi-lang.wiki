@@ -1,9 +1,9 @@
 Memory should be managed correctly to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #1, and to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #2 - it should be done as efficiently as possible.
 
 This is done with 3 layers of managing - allowing easy trade-of between flexibility and performance by the user:
-1. [[#no-performance-overhead---compile-time-only-reference-managing]]
-1. [[#more-flexible-reference-managing---with-a-small-performance-cost]]
-1. [[#maximum-flexibility---but-with-performance-issues]]
+1. [[No performance overhead - compile time only reference managing|Memory-management#no-performance-overhead---compile-time-only-reference-managing]]
+1. [[More flexible reference managing - with a small performance cost|Memory-management#more-flexible-reference-managing---with-a-small-performance-cost]]
+1. [[Maximum flexibility - but with performance issues|Memory-management#maximum-flexibility---but-with-performance-issues]]
 
 Below is a first suggestion to implement this, but it will probably be developed further over time, and maybe even changed completely.
 
@@ -25,7 +25,7 @@ f-owning-func(owner some-string)  # pass ownership, cannot be used anymore
 ## More flexible reference managing - with a small performance cost
 MR will allow more complex and flexible reference managing that come with a small and predictable performance cost.
 
-Same as [[#1|#no-performance-overhead---compile-time-only-reference-managing]] with the addition of weak references.
+Same as [[the first|Memory-management#no-performance-overhead---compile-time-only-reference-managing]] with the addition of weak references.
 To allow this the owner should be declared as "managed". It will work the same way as a regular owner, plus the it can now give "weak" references to any other entity without limitations. Weak references will automatically test that
 the reference is still valid before accessing it.
 
