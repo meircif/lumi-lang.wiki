@@ -3,8 +3,6 @@ Welcome to the mr-dev wiki!
 
 This repository is for developing the MR language syntax and compilers.
 
-<img src="https://image.freepik.com/free-vector/christmas-background-with-burst-of-snowflakes_1048-4336.jpg" width="256">
-
 ## The MR Language
 
 "MR" name was chosen because `.mr` extension was unused and it's sounds like a nickname some of my friend call me (Meir -> MR).
@@ -36,7 +34,3 @@ The iteration will roughly be:
 1. [[MR2 Features]]
 1. [[MR3 Features]]
 1. [[MR4 Features]]
-
-***
-
-_Image <a href="http://www.freepik.com">Designed by kjpargeter / Freepik</a>_
