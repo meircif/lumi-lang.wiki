@@ -15,7 +15,7 @@
     This goal binds together 3 different goals:
     * **Flexible** - whenever possible MR should allow choosing from a variety of options
     * **Easy to write** - Mr code should be easy to learn and writing code should be as efficient as possible
-    * **Easy to maintain** - It should be easy to find an fix bugs and adding new features, even in a large and complex projects
+    * **Easy to maintain** - It should be easy to find an fix bugs and adding new features, even in large and complex projects
 
     The above goals are bound together because no one is prioritized above the other but they sometimes contradict. MR will do its best to reach all of them with minimum harm to each one.
    
