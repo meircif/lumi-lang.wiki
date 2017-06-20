@@ -27,7 +27,7 @@
 * [[Adaptive memory management|Memory-management]] - allowing easy trade-of between flexibility and performance by the user
 * Flexible type system - allow any mix of structures and interfaces
 * Exception-like error handling implemented with return values
-* Strict coding conventions - all ML code should look the same
+* Strict coding conventions - all MR code should look the same
 * Built-in testing and mocking support - mock function and classes can be automatically generated for tests
 * Built-in documentation support
 * Built-in profiling
