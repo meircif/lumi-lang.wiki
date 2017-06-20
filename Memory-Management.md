@@ -1,4 +1,4 @@
-Memory should be managed correctly to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #1, and to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #2 - it should be done as efficiently as possible.
+Memory should be managed correctly to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #1, to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #2 - it should be done as efficiently as possible, and to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #3 - it should be flexible.
 
 This is done with 3 layers of managing - allowing easy trade-of between flexibility and performance by the user:
 1. [[No performance overhead - compile time only reference managing|Memory-management#no-performance-overhead---compile-time-only-reference-managing]]
@@ -26,7 +26,7 @@ f-owning-func(owner some-string)  # pass ownership, cannot be used anymore
 MR will allow more complex and flexible reference managing that come with a small and predictable performance cost.
 
 Same as [[the first|Memory-management#no-performance-overhead---compile-time-only-reference-managing]] with the addition of weak references.
-To allow this the owner should be declared as "managed". It will work the same way as a regular owner, plus the it can now give "weak" references to any other entity without limitations. Weak references will automatically test that
+To allow this the owner should be declared as "managed". It will work the same way as a regular owner, plus that it can now give "weak" references to any other entity without limitations. Weak references will automatically test that
 the reference is still valid before accessing it.
 
 There are several ways to implement this - but all need some extra memory to manage the weak references, plus the extra check if the weak reference is valid. Depends on the implementation of the compiler the extra overhead is small
@@ -59,9 +59,11 @@ To allow empty references, a references must be declared as "conditional" using 
 ```
 user String{Uint8b}? cond-str  # initialized as empty
 cond-str := some-string  # now not empty
-cond-str := _ # now is empty again
-if cond-str?  # check if empty
-  # ...
+cond-str := _  # now is empty again
+if cond-str?  # check if has value
+  # can be used safely here...
+else
+  # here we know it's empty...
 cond-str?.clear()  # raise error if empty
-f-with-cond(user _)  # send empty to function
+func-with-cond(user _)  # send empty to function
 ```
