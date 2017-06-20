@@ -11,15 +11,15 @@ Below is a first suggestion to implement this, but it will probably be developed
 MR will allow performance free reference managing that will be done only in compile time.
 
 Every reference has a single "owner" entity - which is another object or a stack block.
-When an owner is destroyed it automatically destroys the referenced object, unless the ownership was passed to another entity.
-Owners can give the reference to multiple "user" entities - other entities that are deeper in the stack than the owner. Users are free to modify the referenced object freely - but cannot destroy it.
+When an owner is destroyed it automatically destroys the referenced object, unless the ownership was moved to another entity.
+Owners can give the reference to multiple "user" entities - other entities that are deeper in the stack than the owner. Users are free to modify the referenced object freely - but cannot destroy it or modify its sub-owners.
 This is very similar to the memory management in [Rust](https://doc.rust-lang.org/book/ownership.html).
 
-Variables ca also give references as owners - but cannot pass their ownership.
+Stack variables are treated as owners - but they cannot move their ownership.
 ```
 owner String{32} some-string(new{String{32}}(""))
 f-user-func(user some-string)  # give reference to a user
-f-owning-func(owner some-string)  # pass ownership, cannot be used anymore
+f-owning-func(owner some-string)  # move ownership, cannot be used anymore
 ```
 
 ## More flexible reference managing - with a small performance cost
