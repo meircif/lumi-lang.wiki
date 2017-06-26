@@ -13,13 +13,13 @@ MR will allow performance free reference managing that will be done only in comp
 Every reference has a single "owner" entity - which is another object or a stack block.
 When an owner is destroyed it automatically destroys the referenced object, unless the ownership was moved to another entity.
 Owners can give the reference to multiple "user" entities - other entities that are deeper in the stack than the owner. Users are free to modify the referenced object freely - but cannot destroy it or modify its sub-owners.
-This is very similar to the memory management in [Rust](https://doc.rust-lang.org/book/ownership.html).
+This is very similar to the memory management in [Rust](https://doc.rust-lang.org/book/first-edition/ownership.html).
 
 Stack variables are treated as owners - but they cannot move their ownership.
 ```
-owner String{32} some-string(new{String{32}}(""))
-f-user-func(user some-string)  # give reference to a user
-f-owning-func(owner some-string)  # move ownership, cannot be used anymore
+owner String{32} some-string(String{32}.new(""))  # new owner reference
+user-func(user some-string)  # give reference to a user
+owning-func(owner some-string)  # move ownership, cannot be used anymore
 ```
 
 ## More flexible reference managing - with a small performance cost
@@ -34,10 +34,10 @@ and predictable.
 
 _It is also possible to support "strong" reference counting - but this is not added because it can cause memory leaks because of reference loops._
 ```
-managed String{32} some-string(new{String{32}}(""))
-f-user-func(user some-string)  # give reference to a user
-f-weak-func(weak some-string)  # give weak reference
-f-owning-func(managed some-string)  # pass ownership
+managed String{32} some-string(String{32}.new(""))  # new managed reference
+user-func(user some-string)  # give reference to a user
+weak-func(weak some-string)  # give weak reference
+owning-func(managed some-string)  # move ownership
 ```
 
 ## Maximum flexibility - but with performance issues
@@ -47,10 +47,10 @@ To allow this a reference should be declared as "shared". This reference can the
 
 Implementing a garbage-collector has a significant and unpredicted performance cost, but some MR users may be willing to pay it in some sections of their project where performance is less important.
 ```
-shared String{32} some-string(new{String{32}}(""))
-f-shared-func(shared some-string)  # copy strong reference
-f-user-func(user some-string)  # give reference to a user
-f-weak-func(weak some-string)  # give weak reference
+shared String{32} some-string(String{32}.new(""))  # new shared reference
+shared-func(shared some-string)  # copy shared reference
+user-func(user some-string)  # give reference to a user
+weak-func(weak some-string)  # give weak reference
 ```
 
 ## Empty references (nil/null/none)
