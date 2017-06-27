@@ -2,17 +2,73 @@ MR is **strongly typed**, which means that:
 1. Each symbol is statically bound to one specific type and can only hold data from this type.
 2. Type correctness is enforced in compile time by the compiler.
 
-MR has a variety of primitive types and built-in complex types that can be used to create user defined types. These can be created in a variety of typing flavors with different trade-offs between simplicity, generality and performance:
-1. [[Static Structures|Type-System#Static-structures]]
-1. [[Dynamic Interfaces|Type-System#Dynamic-Interfaces]]
-1. [[Mixing Dynamic Interfaces and Static Structures|Type-System#Mixing-Dynamic-Interfaces-and-Static-Structures]]
-1. [[Embedding Dynamic data in Static Structures|Type-System#Embedding-Dynamic-data-in-Static-Structures]]
-1. [[Automatic Dynamic Interfaces|Type-System#Automatic-Dynamic-Interfaces]]
-1. [[Parametrized types|Type-System#Parametrized-types]]
+MR has a variety of primitive types and built-in complex types that can be used to create user defined types. These can be created in a variety of typing styles with different trade-offs between simplicity, generality and performance:
+1. [[Static Structures|Type-System#static-structures]]
+1. [[Dynamic Interfaces|Type-System#dynamic-interfaces]]
+1. [[Mixing Dynamic Interfaces and Static Structures|Type-System#mixing-dynamic-interfaces-and-static-structures]]
+1. [[Embedding Dynamic data in Static Structures|Type-System#embedding-dynamic-data-in-static-structures]]
+1. [[Automatic Dynamic Interfaces|Type-System#automatic-dynamic-interfaces]]
+1. [[Parametrized types|Type-System#parametrized-types]]
 
 ## Static Structures
+This is the most basic, simple and efficient typing style.
+```
+## Static structure example.
+struct Example-struct
+  # may contain variables and references
+  var Int integer-variable
+  user String string-reference
+
+  # may contain method declarations, the implementation can come later...
+  func method(copy Int num)
+  
+  # may contain global members
+  const Int GLOBAL-CONSTANT(12)
+  global var Int global-variable
+  global func global-function(copy Int num)
+
+  # methods implementation, use "self" and "global" to access instance and global members respectively
+  func method(copy Int num)
+    self.integer-variable := num + global.GLOBAL-CONSTANT
+    global.global-variable := num
+
+  func global-function(copy Int num)
+    global.global-variable := num
+
+## A static structure that extends other structures.
+## It contains all members from all extended structures.
+## *In case of a diamond extension - the memory is duplicated.
+struct Extending-struct(Example-struct, Other-struct)
+  # more members can be added
+  var Int additional-field
+
+  # can override methods of extended structures, but not fields
+  func method(copy Int num)
+    self.additional-field := num
+    Example-struct.method(copy num)  # call overridden method
+
+# Dispatch is static
+var Extending-struct extending-struct
+user Example-struct base-struct(extending-struct)
+extending-struct.method(copy 4)  # will call Extending-struct.method
+base-struct.method(copy 4)  # will call Example-struct.method
+```
 
 ## Dynamic Interfaces
+Dynamic interfaces are the basics of dynamic dispatch in MR.
+```
+## Dynamic interface example
+dynamic Example-dynamic
+  # may contain dynamic methods
+  func dynamic-func(copy Int num)
+
+  # usually dynamic interfaces will only contain dynamic methods,
+  # but it may contain any other member except static fields:
+  var Int dynamic-variable
+  static func static-method()
+  # and global members as in static structures
+```
+Types can now implement this interface, and it can be done **retroactively**.
 
 ## Mixing Dynamic Interfaces and Static Structures
 
