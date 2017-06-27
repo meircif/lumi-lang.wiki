@@ -5,7 +5,8 @@
 
 **[[MR Language Goals and Features|MR-Language-Goals-and-Features]]**  
 _[[MR Syntax|MR-Syntax]]_  
-_[[Memory Management|Memory-Management]]_
+_[[Memory Management|Memory-Management]]_  
+_[[Type system|Flexible-type-system]]_
 
 Temporary features:
 [[MR0|MR0-Features]]
