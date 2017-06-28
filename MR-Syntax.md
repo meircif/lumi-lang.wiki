@@ -107,7 +107,9 @@ func multi-argument-function(
   return 4, "some string"
 
 var Int result := function-name(copy 4)
-var Int value, user String reference := multi-argument-function(copy 2, user "input string")
+var Int value, user String reference := multi-argument-function(
+  copy 2,
+  user "input string")
 ```
 
 ## Type Aliasing
@@ -117,8 +119,7 @@ alias New-name for Array{8:Int}
 
 ## Documentation
 ```
-## single line documentation, strict exactly one space after ##
-## can be more then one line...
+## single line documentation
 func documented-function()
   # do stuff
 
