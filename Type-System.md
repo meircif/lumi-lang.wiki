@@ -67,8 +67,22 @@ dynamic Example-dynamic
   var Int dynamic-variable
   static func static-method()
   # and global members as in static structures
+
+# Types can now implement this interface retroactively:
+implement Example-dynamic for Example-struct
+  # all dynamic methods must be implemented
+  func dynamic-func(copy Int num)
+    self.integer-variable := num
+
+  # all dynamic fields must be set with values
+  var Int dynamic-variable(global.GLOBAL-CONSTANT)
+
+# The dispatch is dynamic
+var Example-struct example-struct
+user Example-dynamic example-dynamic(example-struct)
+example-dynamic.dynamic-func(copy 5)
 ```
-Types can now implement this interface, and it can be done **retroactively**.
+_As opposed to static structure references that are simply implemented by one C pointer, dynamic references are implemented using 2 C pointers - one for the static structure and one for the dynamic structure._
 
 ## Mixing Dynamic Interfaces and Static Structures
 
