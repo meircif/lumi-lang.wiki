@@ -5,10 +5,9 @@ This repository is for developing the MR language syntax and compilers.
 
 ## The MR Language
 
-"MR" name was chosen because `.mr` extension was unused and it's sounds like a nickname some of my friend call me (Meir -> MR).
+"MR" name was chosen because `.mr` extension was unused and it's an abbreviation for my name (Meir -> MR).
 
 **The final name of the language will probably be "Lumi".**
-
 
 See [[MR Language Goals and Features]] and [[MR Syntax]] to understand MR language.
 
