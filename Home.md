@@ -8,9 +8,9 @@ This repository is for developing the MR language syntax and compilers.
 "MR" is a temprary name that was chosen because `.mr` extension was unused and it's an abbreviation for my name (Meir -> MR).
 
 The final name of the language will probably be "**Lumi**", with `.lm` extension. It was chosen because:
-* "Lumi" is an abbreviation for "Illuminating", which is clearly a good thing. (and the meaning of my name "Meir" in Hebrew 😄 )
-* "Lumi" means "snow" in Finnish, which is bright, light, handy, flexible, strong and fun. (and I like snow 😃 ❄️)
-* "Lumi" is short and fun to say.
+* "Lumi" is an abbreviation for "Illuminating", which is clearly a good thing. (and the meaning of my name "Meir" in Hebrew 💡😄 )
+* "Lumi" means "snow" in Finnish, which is bright, light, handy, flexible, strong and fun. (and I like snow ❄️😃)
+* "Lumi" is short and fun to say 😄.
 
 The name change will probably happen on first "fully working" compiler release.
 
