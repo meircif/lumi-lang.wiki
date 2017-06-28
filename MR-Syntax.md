@@ -1,4 +1,4 @@
-# General highlights
+# General Highlights
 
 * blocks are declared with indentation (as in Python)
 
@@ -50,7 +50,7 @@ integer-stack-variable := 3 + 8 - 4 * 7 div 2 mod 6
 boolean-variable := true or false and 3 >= 6 or 5 = 6 or not 6 != 0)
 ```
 
-## Control flow
+## Control Flow
 ```
 if num > 30
   # do
@@ -132,3 +132,21 @@ multi-line documentation end --> #)
 func another-documented-function()
   # do stuff
 ```
+
+## Testing and Mocking
+Not decided yet...  
+Will probably use `test`, `assert` and `mock` keywords.
+
+## Type System
+A work in progress, see [[Type system|Type-system]] for some examples.
+
+## Error Handling
+Not decided yet...  
+`raise` keyword will probably be used to raise an error,
+`!` sign may also be used (somehow...).
+
+## Modules and Libraries
+Not decided yet...
+
+## Profiling
+Not decided yet...
