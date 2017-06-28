@@ -20,7 +20,7 @@
 
 ## Comments
 ```
-# single line comment, strict exactly one space after #
+# single line comment
 (# <-- multi-line comment start
 multi
 line
