@@ -7,8 +7,8 @@ MR has a variety of primitive types and built-in complex types that can be used 
 1. [[Dynamic Interfaces|Type-System#dynamic-interfaces]]
 1. [[Mixing Dynamic Interfaces and Static Structures|Type-System#mixing-dynamic-interfaces-and-static-structures]]
 1. [[Embedding Dynamic data in Static Structures|Type-System#embedding-dynamic-data-in-static-structures]]
-1. [[Automatic Dynamic Interfaces|Type-System#automatic-dynamic-interfaces]]
 1. [[Parametrized types|Type-System#parametrized-types]]
+1. [[Automatic Dynamic Interfaces?|Type-System#automatic-dynamic-interfaces]]
 
 ## Static Structures
 This is the most basic, simple and efficient typing style.
@@ -82,12 +82,51 @@ var Example-struct example-struct
 user Example-dynamic example-dynamic(example-struct)
 example-dynamic.dynamic-func(copy 5)
 ```
-_As opposed to static structure references that are simply implemented by one C pointer, dynamic references are implemented using 2 C pointers - one for the static structure and one for the dynamic structure._
+Dynamic interfaces can extend other dynamic interfaces the same way as static structures.
+
+_As opposed to static structure references that are simply implemented by one C pointer, dynamic interface references are implemented using 2 C pointers - one for the static structure and one for the dynamic structure._
 
 ## Mixing Dynamic Interfaces and Static Structures
+Sometimes binding together Static Structures and Dynamic Interfaces is needed.
+The simple way to do this is using the built-in `Bind` type:
+```
+# a reference to a type that both extends "Example-struct" and implements "Example-dynamic"
+user Bind{Example-struct:Example-dynamic} mixed-reference
+```
+A type can be declared in advance as a mix:
+```
+class Mixed-type
+  # every member must specify whether it is static or dynamic
+  static var Int static-field
+  dynamic func dynamic-func(copy Int num)
+```
+Mixed types can extend other static structures, dynamic interfaces or mixed types.
+
+_As dynamic interface references, mixed type references are implemented using 2 C pointers - one for the static structure and one for the dynamic structure._
 
 ## Embedding Dynamic data in Static Structures
-
-## Automatic Dynamic Interfaces
+For some memory optimization scenarios, it is better if a dynamic reference will be implemented only with one C pointer, and the dynamic structure reference will be embedded inside the type static structure (as done in C++).
+This can be done using the built-in `Embed` type:
+```
+# An "Example-struct" structure with "Example-dynamic" reference embedded inside it
+var Embed{Example-struct:Example-dynamic} embedded-variable
+# A "Mixed-type" static structure with a reference to its dynamic structure embedded inside
+var Embed{Mixed-type} embedded-mixed-variable
+```
 
 ## Parametrized types
+
+
+## Automatic Dynamic Interfaces
+This is an experimental feature idea that will allow automatic creation and implementation of dynamic interfaces based on the actual usage of a reference.
+
+For each reference typed as `Auto` the compiler will automatically create a dynamic interface based on the methods called on this reference. Any type that implements the same methods used by the reference can be assigned to it, and an implementation of the dynamic interface will be automatically created by the compiler.
+```
+struct Some-struct
+  func some-method()
+
+var Some-struct some-item
+user Auto automatically-typed-dynamic-reference(some-item)
+automatically-typed-dynamic-reference.some-method()
+```
+This feature is an experimental idea because it's unclear whether it is a good idea, and there may be some edge case that will make it hard to implement.
