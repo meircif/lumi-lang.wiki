@@ -2,16 +2,18 @@ MR is **strongly typed**, which means that:
 1. Each symbol is statically bound to one specific type and can only hold data from this type.
 2. Type correctness is enforced in compile time by the compiler.
 
-MR has a variety of primitive types and built-in complex types that can be used to create user defined types. These can be created in a variety of typing styles with different trade-offs between simplicity, generality and performance:
+MR has a variety of [[primitive types and built-in complex types|MR-Syntax#basics]] that can be used to create user defined types. These can be created in a variety of typing styles with different trade-offs between simplicity, genericity and performance:
 1. [[Static Structures|Type-System#static-structures]]
 1. [[Dynamic Interfaces|Type-System#dynamic-interfaces]]
 1. [[Mixing Dynamic Interfaces and Static Structures|Type-System#mixing-dynamic-interfaces-and-static-structures]]
-1. [[Embedding Dynamic data in Static Structures|Type-System#embedding-dynamic-data-in-static-structures]]
+1. [[Embedding Dynamic Reference in Static Structures|Type-System#embedding-dynamic-reference-in-static-structures]]
 1. [[Parametrized types|Type-System#parametrized-types]]
 1. [[Automatic Dynamic Interfaces?|Type-System#automatic-dynamic-interfaces]]
 
 ## Static Structures
 This is the most basic, simple and efficient typing style.
+
+Static structures are declared using the `struct` keyword:
 ```
 ## Static structure example.
 struct Example-struct
@@ -56,6 +58,8 @@ base-struct.method(copy 4)  # will call Example-struct.method
 
 ## Dynamic Interfaces
 Dynamic interfaces are the basics of dynamic dispatch in MR.
+
+Dynamic interfaces are declared using the `dynamic` keyword:
 ```
 ## Dynamic interface example
 dynamic Example-dynamic
@@ -88,24 +92,26 @@ _As opposed to static structure references that are simply implemented by one C 
 
 ## Mixing Dynamic Interfaces and Static Structures
 Sometimes binding together Static Structures and Dynamic Interfaces is needed.
+
 The simple way to do this is using the built-in `Bind` type:
 ```
 # a reference to a type that both extends "Example-struct" and implements "Example-dynamic"
 user Bind{Example-struct:Example-dynamic} mixed-reference
 ```
-A type can be declared in advance as a mix:
+Another way is to declared a type as a mix in its definition using the `class` keyword:
 ```
 class Mixed-type
   # every member must specify whether it is static or dynamic
   static var Int static-field
   dynamic func dynamic-func(copy Int num)
 ```
-Mixed types can extend other static structures, dynamic interfaces or mixed types.
+Mixed types can extend other static structures, dynamic interfaces and mixed types.
 
 _As dynamic interface references, mixed type references are implemented using 2 C pointers - one for the static structure and one for the dynamic structure._
 
-## Embedding Dynamic data in Static Structures
+## Embedding Dynamic Reference in Static Structures
 For some memory optimization scenarios, it is better if a dynamic reference will be implemented only with one C pointer, and the dynamic structure reference will be embedded inside the type static structure (as done in C++).
+
 This can be done using the built-in `Embed` type:
 ```
 # An "Example-struct" structure with "Example-dynamic" reference embedded inside it
@@ -115,7 +121,7 @@ var Embed{Mixed-type} embedded-mixed-variable
 ```
 
 ## Parametrized types
-It is possible to declare types with parameters. 
+It is possible to declare types with parameters:
 ```
 struct Parametrized-type{Int SIZE:Type Generic}
   var Generic parametrized-typed-variable
@@ -124,6 +130,7 @@ struct Parametrized-type{Int SIZE:Type Generic}
 # For each usage of the parametrized-type a new type will be automatically generated
 var Parametrized-type{8:Int} specific-variable
 ```
+Any type can be parametrized.
 
 ## Automatic Dynamic Interfaces
 This is an experimental feature idea that will allow automatic creation and implementation of dynamic interfaces based on the actual usage of a reference.
@@ -137,4 +144,4 @@ var Some-struct some-item
 user Auto automatically-typed-dynamic-reference(some-item)
 automatically-typed-dynamic-reference.some-method()
 ```
-This feature is an experimental idea because it's unclear whether it is a good idea, and there may be some edge case that will make it hard to implement.
+This feature is an experimental idea because it's unclear whether it is a good idea, and there may be some edge cases that will make it hard to implement.
