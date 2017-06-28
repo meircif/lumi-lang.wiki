@@ -134,8 +134,13 @@ func another-documented-function()
 ```
 
 ## Testing and Mocking
-Not decided yet...  
-Will probably use `test`, `assert` and `mock` keywords.
+```
+test test-function()
+  assert 3 < 5
+
+mock mocked-function()
+  # alternative implementation when running tests
+```
 
 ## Type System
 A work in progress, see [[Type system|Type-system]] for some examples.
