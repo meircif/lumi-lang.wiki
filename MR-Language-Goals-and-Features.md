@@ -24,7 +24,7 @@
 * **Code generating**: MR compiler will initially generate **C code**.  
   Other "modern machine language" codes may also be generated, such as: Java (for android and other devices), Objective-C/Swift (for apple devices), JavaScript (for web application), and more...
 * [[3 form memory management|Memory-management]] - allowing easy trade-off between flexibility and performance by the user
-* [[Flexible type system|Type-system]] - allow variety of typing styles with different trade-offs between simplicity, generality and performance
+* [[Flexible type system|Type-system]] - allow variety of typing styles with different trade-offs between simplicity, genericity and performance
 * Exception-like error handling implemented with return values
 * Strict coding conventions - all MR code should look the same
 * Built-in support for productivity features:
