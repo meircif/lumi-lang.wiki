@@ -15,3 +15,81 @@
   Everything is `lowercase-only-with-hyphens` except types that start with `One-uppercase-letter` and compile time constants that are `FULLY-UPPERCASE`.
 
 * Work in progress...
+
+# Spec
+
+## Comments
+```
+# single line comment, strict exactly one space after #
+(# <-- multi-line comment start
+multi
+line
+comment
+multi-line comment end --> #)
+```
+
+## Basics
+```
+# primitive types
+var Int integer-stack-variable(3)  # initialized with "3"
+var Bool boolean-variable(false)
+var Char character-variable('r')
+var Byte single-byte-variable(`4f`)
+var Real real-number(3.6)  # floating-point
+const Int COMPILE-TIME-CONSTANT(12)
+
+# built-in complex types
+var Array{34:Int} integer-array  # allocated in the stack with 34 length
+var String{128} string-variable
+var Buffer{6} buffer-variable(`39a4e0f112c7`)
+user String string-reference("a static string")
+
+# operators
+integer-stack-variable := 3 + 8 - 4 * 7 div 2 mod 6
+var Bool flag(true or false and 3 >= 6 or 5 = 6 or not 6 != 0)
+```
+
+## Control flow
+```
+if num > 30
+  # do
+  # stuff
+else-if num < 7
+  # do
+  # stuff
+else
+  # do
+  # stuff
+
+do
+  # do stuff
+  while num < 6
+  # do stuff
+  while not boolean-variable  # yes, multiple "while" statement are supported
+  # do stuff
+  if num = 0
+    # do stuff
+    break
+  if num = 3
+    # do stuff
+    continue
+  # do stuff
+
+for num in 3:7  # "num" will iterate 3,4,5,6
+  # do stuff with "num"
+
+switch number
+case 34
+  # do stuff
+case 23
+  # do stuff
+  fallthrough  # this is not the default
+case 45, 67, 26, 56, 67, 89, 56, 87
+  # do stuff
+default
+  # do stuff
+```
+
+## Functions
+```
+```
