@@ -92,4 +92,41 @@ default
 
 ## Functions
 ```
+func function-name(copy Int parameter):(copy Int return-value)
+  # do stuff ...
+  return-value := 0
+  return-value := parameter + return-value
+
+func multi-argument-function(
+    copy Int parameter-by-value,
+    user String parameter-by-reference):(
+    copy Int return-by-value,
+    user String return-by-reference)
+  # do
+  # stuff
+  return 4, "some string"
+
+var Int result := function-name(copy 4)
+var Int value, user String reference := multi-argument-function(copy 2, user "input string")
+```
+
+## Type Aliasing
+```
+alias New-name for Array{8:Int}
+```
+
+## Documentation
+```
+## single line documentation, strict exactly one space after ##
+## can be more then one line...
+func documented-function()
+  # do stuff
+
+(##  <-- multi-line documentation start
+multi
+line
+documentation
+multi-line documentation end --> #)
+func another-documented-function()
+  # do stuff
 ```
