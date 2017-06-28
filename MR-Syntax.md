@@ -12,4 +12,6 @@
 
 * "Kebab case" naming conventions:
 
-  Everything is `lowercase-only-with-hyphens` except types that start with `One-uppercase-letter` and compile time constants that are `FULLY-UPPERCASE`. Is possible due to the strict white-spacing.
+  Everything is `lowercase-only-with-hyphens` except types that start with `One-uppercase-letter` and compile time constants that are `FULLY-UPPERCASE`.
+
+* Work in progress...
