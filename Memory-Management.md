@@ -1,6 +1,6 @@
 Memory should be managed correctly to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #1, to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #2 - it should be done as efficiently as possible, and to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #3 - it should be flexible.
 
-This is done with 3 kinds of managing - allowing easy trade-off between flexibility and performance by the user:
+This is done by combining 3 forms of managing - allowing easy trade-off between flexibility and performance by the user:
 1. [[No performance overhead - compile time only reference managing|Memory-management#no-performance-overhead---compile-time-only-reference-managing]]
 1. [[More flexible reference managing - with a small performance cost|Memory-management#more-flexible-reference-managing---with-a-small-performance-cost]]
 1. [[Maximum flexibility - but with performance issues|Memory-management#maximum-flexibility---but-with-performance-issues]]
