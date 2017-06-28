@@ -115,7 +115,15 @@ var Embed{Mixed-type} embedded-mixed-variable
 ```
 
 ## Parametrized types
+It is possible to declare types with parameters. 
+```
+struct Parametrized-type{Int SIZE:Type Generic}
+  var Generic parametrized-typed-variable
+  var Buffer{SIZE} parametrized-sized-variable
 
+# For each usage of the parametrized-type a new type will be automatically generated
+var Parametrized-type{8:Int} specific-variable
+```
 
 ## Automatic Dynamic Interfaces
 This is an experimental feature idea that will allow automatic creation and implementation of dynamic interfaces based on the actual usage of a reference.
