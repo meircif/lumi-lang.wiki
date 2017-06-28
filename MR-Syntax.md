@@ -17,6 +17,7 @@
 * Work in progress...
 
 # Spec
+The full syntax is still a work in progress, so this spec is a taste of what **may** be the final syntax. Changes will happily be made based on coding experience and suggestions.
 
 ## Comments
 ```
@@ -46,7 +47,7 @@ user String string-reference("a static string")
 
 # operators
 integer-stack-variable := 3 + 8 - 4 * 7 div 2 mod 6
-var Bool flag(true or false and 3 >= 6 or 5 = 6 or not 6 != 0)
+boolean-variable := true or false and 3 >= 6 or 5 = 6 or not 6 != 0)
 ```
 
 ## Control flow
