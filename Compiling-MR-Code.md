@@ -1,3 +1,6 @@
+In order to compile MR code the MR compiler must first be compiled using a C compiler.  
+The MR compiler can then be used to generate C code from the MR code.
+
 _In all shell examples below `$CC` assumed to hold the C compiler._
 
 # Latest Version - MR3
