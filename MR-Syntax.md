@@ -16,6 +16,24 @@
 
 * Work in progress...
 
+# Examples
+## Hello World
+```
+main func()
+  sys.print("hello world")
+```
+
+## Fibonacci
+```
+func fibonacci(copy Int n):(copy Int res)
+  var Int prev(1)
+  res := 0
+  for _ in n
+    var Int sum(res + prev)
+    prev := res
+    res := sum
+```
+
 # Spec
 The full syntax is still a work in progress, so this spec is a taste of what **may** be the final syntax. Changes will happily be made based on coding experience and suggestions.
 
