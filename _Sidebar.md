@@ -8,6 +8,8 @@ _[[MR Syntax|MR-Syntax]]_
 _[[Memory Management|Memory-Management]]_  
 _[[Type system|Type-System]]_
 
+[[Compiling MR Code|Compiling-MR-code]]
+
 Temporary features:
 [[MR0|MR0-Features]]
 [[MR1|MR1-Features]]
