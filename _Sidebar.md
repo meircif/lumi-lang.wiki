@@ -3,12 +3,12 @@
 
 **[Home](https://github.com/meircif/mr-dev/wiki)**
 
-**[[MR Language Goals and Features|MR-Language-Goals-and-Features]]**  
-_[[MR Syntax|MR-Syntax]]_  
-_[[Memory Management|Memory-Management]]_  
-_[[Type system|Type-System]]_
+**[[MR Language Goals and Features]]**  
+_[[MR Syntax]]_  
+_[[Memory Management]]_  
+_[[Type system]]_
 
-[[Compiling MR Code|Compiling-MR-Code]]
+[[Compiling MR Code]]
 
 Temporary features:
 [[MR0|MR0-Features]]
