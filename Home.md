@@ -41,4 +41,4 @@ The iteration will roughly be:
 1. [[MR4 Features]]
 
 ## Using MR
-See [[Compiling MR Code|Compiling-MR-code]] to learn how to compile the MR compiler and use it to compile MR code.
+See [[Compiling MR Code]] to learn how to compile the MR compiler and use it to compile MR code.
