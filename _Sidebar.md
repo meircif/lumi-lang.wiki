@@ -3,7 +3,7 @@
 
 **[Home](https://github.com/meircif/mr-dev/wiki)**
 
-**[[Language Goals and Features|MR-Language-Goals-and-Features]]**  
+**[[MR Language Goals and Features]]**  
 _[[MR Syntax]]_  
 _[[Memory Management]]_  
 _[[Type system]]_
