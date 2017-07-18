@@ -1,5 +1,6 @@
-In all shell examples `$CC` holds the C compiler.
-# Latest - MR3
+_In all shell examples below `$CC` assumed to hold the C compiler._
+
+# Latest Version - MR3
 ```sh
 # compiling the MR3 compiler
 $CC MR3/mr3-compiler.c MR2/mr.2.c -IMR2 -o mr3-compiler
@@ -8,10 +9,28 @@ $CC MR3/mr3-compiler.c MR2/mr.2.c -IMR2 -o mr3-compiler
 mr3-compiler hello.3.mr
 
 # compiling the C code as an executable
-$CC hello.c MR3/mr.3.c -IMR3 -o hello
+$CC hello.c MR3/mr.3.c -I. -IMR3 -o hello
+```
+## mrb - compiling MR and C executable in one command
+The `mrb` command compiles an executable directly from MR code, by running MR compiler and C compiler one after another.
+
+To build `mrb`, run:
+```sh
+$CC mrb.c MR3/mr.3.c -I. -IMR3 -o mrb
 ```
 
-# Old versions
+From now on, `mrb` can be used:
+```sh
+# Compiles "hello" executable in one command
+mrb hello.3.mr
+```
+
+Notes:
+* `mrb` uses the `CC` environment variable to determine the C compiler, using `gcc` if not exists
+* `mrb` assumes the MR compiler is already compiled and is in `PATH`
+* `mrb` supports all MR version from MR0 to MR3
+
+# Old Versions
 ## MR2
 ```sh
 # compiling the MR2 compiler
@@ -39,7 +58,7 @@ $CC hello.c MR1/mr.1.c -IMR1 -o hello
 ## MR0
 ```sh
 # compiling the MR0 compiler
-$CC MR0/*.c -o mr0-compiler
+$CC MR0/mr0-compiler.c MR0/mr0-file.c MR0/mr0-string.c -o mr0-compiler
 
 # compiling hello.0.mr to hello.c
 mr0-compiler hello.0.mr hello.c
