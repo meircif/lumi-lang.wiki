@@ -25,13 +25,44 @@ main func()
 
 ## Fibonacci
 ```
-func fibonacci(copy Int n):(copy Int res)
+func fibonacci(copy Int n)->(copy Int res)
   var Int prev(1)
   res := 0
   for _ in n
     var Int sum(res + prev)
     prev := res
     res := sum
+```
+
+## Complex number
+```
+static Complex
+  var Int real
+  var Int imaginary
+  
+  func str(user String out-str)
+    self.real.str(out-str)
+    out-str.append(' ')
+    if self.imaginary > 0
+      out-str.append('+')
+    else
+      out-str.append('-')
+    out-str.append(' ')
+    var String{128} imaginary-str
+    if self.imaginary > 0
+        self.imaginary.str(user imaginary-str)
+    else
+        (- self.imaginary).str(user imaginary-str)
+    out-str.concat(user imaginary-str)
+    out-str.append(copy 'i')
+
+main func(user Array{String} argv)
+  var Complex complex
+  complex.real := 5
+  complex.imaginary := 3
+  var String{1024} complex-str
+  complex.str(complex-str)
+  sys.print(complex-str)
 ```
 
 # Spec
