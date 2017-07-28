@@ -12,7 +12,7 @@
 
 * "Kebab case" naming conventions:
 
-  Everything is `lowercase-only-with-hyphens` except types that start with `One-uppercase-letter` and compile time constants that are `FULLY-UPPERCASE`.
+  Everything is `lowercase-only-with-hyphens` except types that are `FirstLetterUppercase` (CamelCase) and compile time constants that are `FULLY-UPPERCASE`.
 
 * Work in progress...
 
@@ -80,9 +80,11 @@ else
   # do
   # stuff
 
+# A loop that continues while every "while" statement inside is true,
+# stops immediately when the first "while" statement inside is false
 do
   # do stuff
-  while num < 6
+  while num < 6  # continue with the loop while condition is true, else breaking immediately
   # do stuff
   while not boolean-variable  # yes, multiple "while" statement are supported
   # do stuff
@@ -111,14 +113,14 @@ default
 
 ## Functions
 ```
-func function-name(copy Int parameter):(copy Int return-value)
+func function-name(copy Int parameter)->(copy Int return-value)
   # do stuff ...
   return-value := 0
   return-value := parameter + return-value
 
 func multi-argument-function(
     copy Int parameter-by-value,
-    user String parameter-by-reference):(
+    user String parameter-by-reference)->(
     copy Int return-by-value,
     user String return-by-reference)
   # do
