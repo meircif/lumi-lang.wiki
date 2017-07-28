@@ -36,7 +36,7 @@ func fibonacci(copy Int n)->(copy Int res)
 
 ## Complex number
 ```
-static Complex
+struct Complex
   var Int real
   var Int imaginary
   
