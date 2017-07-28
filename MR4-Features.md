@@ -1,5 +1,8 @@
 Extend features
 
+1. function outputs with `->` instead of `:`
+1. ignore empty lines
+1. enforce `var` and `copy` in primitives
 1. Complex members
 1. Any depth of sub-typing
 1. Managed and weak reference support
