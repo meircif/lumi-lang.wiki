@@ -6,7 +6,8 @@
 **[[MR Language Goals and Features]]**  
 _[[MR Syntax]]_  
 _[[Memory Management]]_  
-_[[Type system]]_
+_[[Type system]]_  
+_[[Thread Safety]]_
 
 [[Compiling MR Code]]
 
