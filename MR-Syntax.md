@@ -95,9 +95,19 @@ var Buffer{6} buffer-variable(`39a4e0f112c7`)
 user String string-reference("a static string")
 
 # operators
-integer-stack-variable := 3 + 8 - 4 * 7 div 2 mod 6
-boolean-variable := true or false and 3 >= 6 or 5 = 6 or not 6 != 0)
+integer-stack-variable := 3 + 8 - (4 * 7 div 2 mod 6)
+boolean-variable := true or false and 3 >= 6 or 5 = 6 or not 6 != 0
 ```
+### Operator Precedence
+1. `. [] () ?`, left-to-right
+1. `- +`, `* div mod`, `| & ^ >> <<`, left-to-right _(1)_
+1. `= != > < >= <=`, left-to-right _(2)_
+1. `not`, only one is logical
+1. `or`, `and`, left-to-right _(1)_
+1. `:= += -= *=`, only one allowed
+
+_(1) cannot combine operators from different sub-groups of this group, they must be separated using `()`  
+(2) multiple operators from this group combined will be separated with `and` operator, for example, `a < b < c < d` is treated as `(a < b and b < c and c < d)`_
 
 ## Control Flow
 ```
