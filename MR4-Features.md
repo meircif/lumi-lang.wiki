@@ -7,9 +7,10 @@ Extend features
 1. Specific output file
 1. Generate C89 standard code
 1. Enforce `var` and `copy` in primitives
-
 1. Support `struct` and `class` types only
 1. Dynamic pointer in reference
+1. Function objects
+
 1. Constructors
 1. Managed and weak reference support
 1. Re-support `native` to run external C code
