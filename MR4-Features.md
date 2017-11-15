@@ -10,6 +10,7 @@ Extend features
 1. Support `struct` and `class` types only
 1. Dynamic pointer in reference
 1. Function objects
+1. Dynamic allocation in expression:`Type{parameters}()`
 
 1. Constructors
 1. Managed and weak reference support
