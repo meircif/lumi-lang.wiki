@@ -101,7 +101,7 @@ boolean-variable := true or false and 3 >= 6 or 5 = 6 or not 6 != 0
 ### Operator Precedence
 1. `. [] () ?`, left-to-right
 1. `- +`, `* div mod`, `| & ^ >> <<`, left-to-right _(1)_
-1. `= != > < >= <=`, left-to-right _(2)_
+1. `= != > < >= <= is is-not`, left-to-right _(2)_
 1. `not`, only one is logical
 1. `or`, `and`, left-to-right _(1)_
 1. `:= += -= *=`, only one allowed
