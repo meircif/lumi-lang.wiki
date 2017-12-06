@@ -22,7 +22,6 @@ Extend features
 1. Basic error handling
 1. For-each loop
 1. Can extend generic types
-1. Fix `?` operator
 1. Change comment char not to be `#`
 1. Multiline strings
 1. `switch` statement for primitives and strings?
