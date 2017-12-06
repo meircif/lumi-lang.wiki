@@ -15,15 +15,16 @@ Extend features
 1. Managed and weak reference support
 1. Use `is` and `is-not` to compare references
 1. Read from stdin using `sys.getchar` and `sys.getline`
-1. Add file objects `sys.stdout`, `sys.stdin`, `sys.stderr`
+1. Add file objects `stdout`, `stdin`, `stderr`
+1. Removing `EOF`, char getters now also return whether EOF reached
 
 1. Re-support `native` to run external C code
-1. Multiline strings
 1. Basic error handling
 1. For-each loop
 1. Can extend generic types
 1. Fix `?` operator
 1. Change comment char not to be `#`
+1. Multiline strings
 1. `switch` statement for primitives and strings?
 1. Better mocking?
 1. Basic Enum?
