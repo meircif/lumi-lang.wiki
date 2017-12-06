@@ -14,6 +14,9 @@ Extend features
 1. Constructors: `new(...)`
 
 1. Managed and weak reference support
+1. Use `is` and `is-not` to compare references
+1. Read from stdin using `sys.scanc` and `sys.scanln`
+1. File objects `sys.stdout`, `sys.stdin`, `sys.stderr`
 1. Re-support `native` to run external C code
 1. Multiline strings
 1. Basic error handling
