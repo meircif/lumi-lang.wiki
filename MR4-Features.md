@@ -19,9 +19,15 @@ Extend features
 1. Removing `EOF`, char getters now also return whether EOF reached
 1. Re-support `native` to run external C code
 1. Can extend generic types
+1. Basic error handling 
+    ```
+    try
+      # an error here will jump to the end of the block (and will be ignored)
+    catch
+      # if an error happens this block will run
+    ```
+1. For-each loop: `for [value] in [iterator]`, an iterator is a number, string, array, or any type with functions `has()->(Bool)`, `get()->([type])` and `next()`, [value] should be a variable of type [type]
 
-1. Basic error handling
-1. For-each loop
 1. Complex members
 1. Change comment char not to be `#`
 1. Multiline strings
