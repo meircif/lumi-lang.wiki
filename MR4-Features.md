@@ -28,9 +28,9 @@ Extend features
     ```
 1. For-each loop: `for [value] in [iterator]`, an iterator is a number, string, array, or any type with functions `has()->(Bool)`, `get()->([type])` and `next()`, [value] should be a variable of type [type]
 1. Complex members
+1. Change documentation to start end end with `~~~`, comment line symbol to be `;` and comment block to start with `[;` and end with `;]`
 
 1. Verbose run-time errors
-1. Change comment char not to be `#`
 1. Multi-line strings
 1. Code coverage
 1. `switch` statement for primitives and strings?
