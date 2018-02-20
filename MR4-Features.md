@@ -30,8 +30,20 @@ Extend features
 1. Complex members
 1. Change documentation to start end end with `~~~`, comment line symbol to be `;` and comment block to start with `[;` and end with `;]`
 1. Verbose run-time errors, can raise with message: `raise [string expression]`
+1. Multi-line strings: 
+    ```
+    str := "multi
+        line
+        string"
+    ; is like
+    str := "multi\nline\nstring"
+    ; and
+    str := "split\
+        line"
+    ; is like
+    str := "splitline"
+    ```
 
-1. Multi-line strings
 1. Code coverage
 1. `switch` statement for primitives and strings?
 1. Better mocking?
