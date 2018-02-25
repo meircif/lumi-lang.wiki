@@ -43,8 +43,8 @@ Extend features
     ; is like
     str := "splitline"
     ```
+1. Code coverage: `mr4-compiler [tested files ...] -test [untested files ...]`
 
-1. Code coverage
 1. `switch` statement for primitives and strings?
 1. Better mocking?
 1. Basic Enum?
