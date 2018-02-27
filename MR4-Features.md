@@ -44,11 +44,10 @@ Extend features
     str := "splitline"
     ```
 1. Code coverage: `mr4-compiler [tested files ...] -test [untested files ...]`
-
 1. Better mocking:
-    - can mock builtin functions
-    - can call mocked function
-    - can deactivate and activate mocks
+    - can mock builtin functions `mock Sys.println(user String s) ...`
+    - can call mocked function `func.mocked(...)`
+    - can deactivate and activate mocks `func.active := false`
 
 1. `switch` statement for primitives and strings?
 1. Basic Enum?
