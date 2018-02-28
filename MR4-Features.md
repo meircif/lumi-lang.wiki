@@ -48,6 +48,16 @@ Extend features
     - can mock builtin functions `mock Sys.println(user String s) ...`
     - can call mocked function `func.mocked(...)`
     - can deactivate and activate mocks `func.active := false`
+1. Int constants: `const Int NAME [value]`
+1. Basic Enums: 
+    ```
+    ; decleration
+    enum Name
+      VALUE
+      ANOTHER-VALUE
+    ; usage
+    Name.VALUE
+    Name.length
+    ```
 
-1. `switch` statement for primitives and strings?
-1. Basic Enum?
+1. Basic module system
