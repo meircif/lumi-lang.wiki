@@ -43,7 +43,7 @@ Extend features
     ; is like
     str := "splitline"
     ```
-1. Code coverage: `mr4-compiler -t tested-module ...`
+1. Code coverage: `mr4-compiler -t [tested-module] ...`
 1. Better mocking:
     - can mock builtin functions `mock Sys.println(user String s) ...`
     - can call mocked function `func.mocked(...)`
