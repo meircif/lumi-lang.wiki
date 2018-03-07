@@ -43,7 +43,7 @@ Extend features
     ; is like
     str := "splitline"
     ```
-1. Code coverage: `mr4-compiler [tested files ...] -test [untested files ...]`
+1. Code coverage: `mr4-compiler -t tested-module ...`
 1. Better mocking:
     - can mock builtin functions `mock Sys.println(user String s) ...`
     - can call mocked function `func.mocked(...)`
@@ -59,5 +59,4 @@ Extend features
     Name.VALUE
     Name.length
     ```
-
-1. Basic module system
+1. Basic module system: each file should start with `module [module-name]`
