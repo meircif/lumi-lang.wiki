@@ -4,14 +4,14 @@ Welcome to the **lumi-lang** repository Wiki!
 This repository is for developing the Lumi language syntax and compilers.
 
 ## The Lumi Language
+See [[Lumi Language Goals and Features]] and [[Lumi Syntax]] to understand Lumi language.
+
+Lumi files use `.lm` extension.
+
 "Lumi" was chosen because:
 * "Lumi" is an abbreviation for "Illuminating", which is clearly a good thing. (and the meaning of my name "Meir" in Hebrew)
 * "Lumi" means "snow" in Finnish, which is bright, light, handy, flexible, strong and fun. (and I like snow)
 * "Lumi" is short and fun to say.
-
-Lumi files use `.lm` extension.
-
-See [[Lumi Language Goals and Features]] and [[Lumi Syntax]] to understand Lumi language.
 
 ## How can I help?
 Chose your difficulty:
