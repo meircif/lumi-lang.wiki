@@ -1,44 +1,48 @@
-# MR Language Development Wiki
-Welcome to the mr-dev repository Wiki!
+# Lumi Programming Language Development Wiki
+Welcome to the **lumi-lang** repository Wiki!
 
-This repository is for developing the MR language syntax and compilers.
+This repository is for developing the Lumi language syntax and compilers.
 
-## The MR Language
-"MR" is a temprary name that was chosen because `.mr` extension was unused and it's an abbreviation for my name (Meir -> MR).
-
-The final name of the language will probably be "**Lumi**", with `.lm` extension. It was chosen because:
+## The Lumi Language
+"Lumi" was chosen because:
 * "Lumi" is an abbreviation for "Illuminating", which is clearly a good thing. (and the meaning of my name "Meir" in Hebrew)
 * "Lumi" means "snow" in Finnish, which is bright, light, handy, flexible, strong and fun. (and I like snow)
 * "Lumi" is short and fun to say.
 
-The name change will probably happen on first "fully working" compiler release.
+Lumi files use `.lm` extension.
 
-See [[MR Language Goals and Features]] and [[MR Syntax]] to understand MR language.
+See [[MR Language Goals and Features]] and [[MR Syntax]] to understand Lumi language.
 
 ## How can I help?
-Currently the best way to help is review this Wiki and notify me on any problem, question or suggestion you have about the concepts or the syntax of the language.
+Chose your difficulty:
+### easy
+Review this Wiki and notify me on any problem, question or suggestion you have about the concepts or the syntax of the language.
+### medium
+Add a standard library using TL4 syntax.
+### hard
+Review or add features to the future TL5 compiler.
 
 ## Compiler developing process
-Mr language compiler developing is done in an iterative style, where in each step a compiler is written to a temporary MR language which is a partial (or different) syntax of the final MR language.
+Lumi language compiler developing is done in an iterative style, where in each step a compiler is written to a temporary Lumi language - "TL" - which is a partial (or different) syntax of the final Lumi language.
 
-These temporary MR languages are marked as "MR[number]" where "number is the iteration step number. "MR0" is the initial compiler temporary MR language, the next iteration will be MR1 and so on...
-Files written in a temporary MR languages Mr[n] should have a prefix of `.[n].mr`.
+These temporary Lumi languages are marked as "TL[number]" where "number is the iteration step number. "TL0" is the initial compiler temporary Lumi language, the next iteration will be TL1 and so on...
+Files written in a temporary Lumi languages TL[n] should have a prefix of `.[n].lm`.
 
-Each compiler will be written in a temporary MR language and will be compiled into C. Note that each compiler can be written in MR[n] but compile Mr[m] code, where "m" can be different that "n". For example - `mr2-compiler.1.mr` is a code file written om MR1 that implements a compiler for MR2.
+Each compiler will be written in a temporary Lumi language and will be compiled into C. Note that each compiler can be written in TL[n] but compile TL[m] code, where "m" can be different that "n". For example - `tl2-compiler.1.lm` is a code file written in TL1 that implements a compiler for TL2.
 
 The iteration will roughly be:
 
-1. Write MR0 compiler with C
-1. Write MR0 compiler with MR0, and compile it to C using the C MR0 compiler
-1. Write MR1 compiler with MR0, and compile it to C with the the MR0 compiler
-1. Write MR2 compiler with MR1, and so on...
+1. Write TL0 compiler with C
+1. Write TL0 compiler with TL0, and compile it to C using the C TL0 compiler
+1. Write TL1 compiler with TL0, and compile it to C with the the TL0 compiler
+1. Write TL2 compiler with TL1, and so on...
 
-### Temporary MR languages features
+### Temporary Lumi languages features
 1. [[MR0 Features]]
 1. [[MR1 Features]]
 1. [[MR2 Features]]
 1. [[MR3 Features]]
 1. [[MR4 Features]]
 
-## Using MR
-See [[Compiling MR Code]] to learn how to compile the MR compiler and use it to compile MR code.
+## Using Lumi
+See [[Compiling MR Code]] to learn how to compile the Lumi compiler and use it to compile Lumi code.
