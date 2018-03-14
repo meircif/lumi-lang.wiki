@@ -18,9 +18,9 @@ Chose your difficulty:
 ### easy
 Review this Wiki and notify me on any problem, question or suggestion you have about the concepts or the syntax of the language.
 ### medium
-Add a standard library using TL4 syntax.
+Add a standard library using the latest [[Temporary Lumi 4 (TL4) Syntax|Lumi-Syntax]].
 ### hard
-Review or add features to the future TL5 compiler.
+Review or add features to the future [[Temporary Lumi 5 (TL5) compiler|TL5-features]].
 
 ## Compiler developing process
 Lumi language compiler developing is done in an iterative style, where in each step a compiler is written to a temporary Lumi language - "TL" - which is a partial (or different) syntax of the final Lumi language.
