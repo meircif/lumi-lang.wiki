@@ -1,4 +1,4 @@
-Support features that allow writing code that will not change much in next MR steps.
+Support features that allow writing code that will not change much in next TL steps.
 This will make long-term driven coding efficient, with design, documentation, code-review and tests.
 
 1. Support any order of decelerations - one can use stuff declared after it
