@@ -1,4 +1,4 @@
-As the initial step, MR0 supports the minimum needed for a working compiler:
+As the initial step, TL0 supports the minimum needed for a working compiler:
 
 1. only generate C code
 1. only one input and output file
@@ -20,10 +20,10 @@ As the initial step, MR0 supports the minimum needed for a working compiler:
 1. each blocks must end with one non-indented empty line
 1. not supporting comment
 1. no OOP or structs
-1. only basic file IO support using native C function API implemented in `mr0-file.cc`
-1. only basic string support using native C function API implemented in `mr0-string.cc`
+1. only basic file IO support using native C function API implemented in `tl0-file.cc`
+1. only basic string support using native C function API implemented in `tl0-string.cc`
 1. names and expression are copied to the generated C file as-is, except replacing any `-` character with `_`
 1. basic assignment support: `var-name := (expression)`, assignment to a pointed variable is done by `out var-name := (expression)`
 1. `native type [name]` is generated as `typedef void* [name]`
 1. `native func ...` is generated as a function declaration
-1. `#include "mr0-c-api.h"` is generated
+1. `#include "tl0-c-api.h"` is generated
