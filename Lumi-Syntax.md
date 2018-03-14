@@ -70,12 +70,12 @@ The full syntax is still a work in progress, so this spec is a taste of what **m
 
 ## Comments
 ```
-# single line comment
-(# <-- multi-line comment start
+; single line comment
+[; <-- multi-line comment start
 multi
 line
 comment
-multi-line comment end --> #)
+multi-line comment end --> ;]
 ```
 
 ## Basics
@@ -100,7 +100,7 @@ boolean-variable := true or false and 3 >= 6 or 5 = 6 or not 6 != 0
 ```
 ### Operator Precedence
 1. `. [] () ?`, left-to-right
-1. `- +`, `* div mod`, `| & ^ >> <<`, left-to-right _(1)_
+1. `- +`, `* div mod`, `bor band xor >> <<`, left-to-right _(1)_
 1. `= != > < >= <= is is-not`, left-to-right _(2)_
 1. `not`, only one is logical
 1. `or`, `and`, left-to-right _(1)_
@@ -181,15 +181,15 @@ alias New-name for Array{8:Int}
 
 ## Documentation
 ```
-## single line documentation
+~~~ single line documentation ~~~
 func documented-function()
   # do stuff
 
-(##  <-- multi-line documentation start
+~~~  <-- multi-line documentation start
 multi
 line
 documentation
-multi-line documentation end --> #)
+multi-line documentation end --> ~~~
 func another-documented-function()
   # do stuff
 ```
