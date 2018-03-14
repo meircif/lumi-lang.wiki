@@ -11,7 +11,7 @@ This repository is for developing the Lumi language syntax and compilers.
 
 Lumi files use `.lm` extension.
 
-See [[MR Language Goals and Features]] and [[MR Syntax]] to understand Lumi language.
+See [[Lumi Language Goals and Features]] and [[Lumi Syntax]] to understand Lumi language.
 
 ## How can I help?
 Chose your difficulty:
@@ -38,11 +38,11 @@ The iteration will roughly be:
 1. Write TL2 compiler with TL1, and so on...
 
 ### Temporary Lumi languages features
-1. [[MR0 Features]]
-1. [[MR1 Features]]
-1. [[MR2 Features]]
-1. [[MR3 Features]]
-1. [[MR4 Features]]
+1. [[TL0 Features]]
+1. [[TL1 Features]]
+1. [[TL2 Features]]
+1. [[TL3 Features]]
+1. [[TL4 Features]]
 
 ## Using Lumi
-See [[Compiling MR Code]] to learn how to compile the Lumi compiler and use it to compile Lumi code.
+See [[Compiling Lumi Code]] to learn how to compile the Lumi compiler and use it to compile Lumi code.
