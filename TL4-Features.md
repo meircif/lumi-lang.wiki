@@ -1,4 +1,4 @@
-Extend features
+First "full" and "safe" compiler - all features to easily write a module, (almost) no crashes
 
 1. Function outputs with `->` instead of `:`
 1. Ignore empty lines
