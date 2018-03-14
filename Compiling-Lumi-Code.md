@@ -3,18 +3,18 @@ The Lumi compiler can then be used to generate C code from the Lumi code.
 
 _In all shell examples below `$CC` assumed to hold the C compiler._
 
-# Latest Version - TL3
+# Latest Version - TL4
 ```sh
-# compiling the TL3 compiler
-$CC TL3/tl3-compiler.c TL2/lumi.2.c -ITL2 -o tl3-compiler
+# compiling the TL4 compiler
+$CC TL4/tl4-compiler.c TL3/lumi.3.c -ITL3 -ITL4 -I. -o tl4-compiler
 
-# compiling hello.3.lm to hello.c
-tl3-compiler hello.3.lm
+# compiling hello.4.lm to hello.c
+tl4-compiler hello.c hello.4.lm
 
 # compiling the C code as an executable
-$CC hello.c TL3/lumi.3.c -I. -ITL3 -o hello
+$CC hello.c TL4/lumi.4.c -ITL4 -o hello
 ```
-## lumi - compiling Lumi and C executable in one command
+## "lumi" command - compiling Lumi and C executable in one command
 The `lumi` command compiles an executable directly from Lumi code, by running Lumi compiler and C compiler one after another.
 
 To build `lumi`, run:
@@ -34,6 +34,17 @@ Notes:
 * `lumi` supports all TL version from TL0 to TL3
 
 # Old Versions
+## TL3
+```sh
+# compiling the TL3 compiler
+$CC TL3/tl3-compiler.c TL2/lumi.2.c -ITL2 -o tl3-compiler
+
+# compiling hello.3.lm to hello.c
+tl3-compiler hello.3.lm
+
+# compiling the C code as an executable
+$CC hello.c TL3/lumi.3.c -I. -ITL3 -o hello
+```
 ## TL2
 ```sh
 # compiling the TL2 compiler
