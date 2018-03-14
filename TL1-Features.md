@@ -9,8 +9,8 @@ Adding features that will make it easier to write more complex compilers:
   * `[if/while] func-name([params]): [out params] ...`
   * `[var] := func-name([params]): [out params] ...`
 1. comments are copied to C
-1. #include `mr.1.h` is generated
-1. all external C code is now in `mr.1.c`
+1. #include `lumi.1.h` is generated
+1. all external C code is now in `lumi.1.c`
 1. support for variable `argv` input parameter
 1. basic error handling: `raise` will start an error that will terminate the program while writing to `stderr` the function call trace (in the generate C code)
 1. adding support for system functios: `exit`, `system` and `getenv`
