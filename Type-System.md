@@ -1,8 +1,8 @@
-MR is **strongly typed**, which means that:
+Lumi is **strongly typed**, which means that:
 1. Each symbol is statically bound to one specific type and can only hold data from this type.
 2. Type correctness is enforced in compile time by the compiler.
 
-MR has a variety of [[primitive types and built-in complex types|MR-Syntax#basics]] that can be used to create user defined types. These can be created in a variety of typing styles with different trade-offs between simplicity, genericity and performance:
+Lumi has a variety of [[primitive types and built-in complex types|Lumi-Syntax#basics]] that can be used to create user defined types. These can be created in a variety of typing styles with different trade-offs between simplicity, generality and performance:
 1. [[Static Structures|Type-System#static-structures]]
 1. [[Dynamic Interfaces|Type-System#dynamic-interfaces]]
 1. [[Mixing Dynamic Interfaces and Static Structures|Type-System#mixing-dynamic-interfaces-and-static-structures]]
