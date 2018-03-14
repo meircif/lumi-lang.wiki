@@ -17,9 +17,9 @@ This is very similar to the memory management in [Rust](https://doc.rust-lang.or
 
 Stack variables are treated as owners - but they cannot move their ownership.
 ```
-owner String some-string(String.new(""))  # new owner reference
-user-func(user some-string)  # give reference to a user
-owning-func(owner some-string)  # move ownership, cannot be used anymore
+owner String some-string(String.new(""))  ; new owner reference
+user-func(user some-string)  ; give reference to a user
+owning-func(owner some-string)  ; move ownership, cannot be used anymore
 ```
 
 ## More flexible reference managing - with a small performance cost
@@ -34,10 +34,10 @@ and predictable.
 
 _Strong reference counting is not supported because it can cause memory leaks because of reference loops._
 ```
-managed String some-string(String.new(""))  # new managed reference
-user-func(user some-string)  # give reference to a user
-weak-func(weak some-string)  # give weak reference
-owning-func(managed some-string)  # move ownership
+managed String some-string(String.new(""))  ; new managed reference
+user-func(user some-string)  ; give reference to a user
+weak-func(weak some-string)  ; give weak reference
+owning-func(managed some-string)  ; move ownership
 ```
 
 ## Maximum flexibility - but with performance issues
@@ -47,23 +47,23 @@ To allow this a reference should be declared as "shared". This reference can the
 
 Implementing a garbage-collector has a significant and unpredicted performance cost, but some MR users may be willing to pay it in some sections of their project where performance is less important.
 ```
-shared String some-string(String.new(""))  # new shared reference
-shared-func(shared some-string)  # copy shared reference
-user-func(user some-string)  # give reference to a user
-weak-func(weak some-string)  # give weak reference
+shared String some-string(String.new(""))  ; new shared reference
+shared-func(shared some-string)  ; copy shared reference
+user-func(user some-string)  ; give reference to a user
+weak-func(weak some-string)  ; give weak reference
 ```
 
 ## Empty references (nil/null/none)
 As default, (non-weak) references always point to a legal object.
 To allow empty references, a references must be declared as "conditional" using the `?` sign. Empty value can be set using `_`.
 ```
-user String? cond-str  # initialized as empty
-cond-str := some-string  # now not empty
-cond-str := _  # now is empty again
-if cond-str?  # check if has value
-  # can be used safely here...
+user String? cond-str  ; initialized as empty
+cond-str := some-string  ; now not empty
+cond-str := _  ; now is empty again
+if cond-str?  ; check if has value
+  ; can be used safely here...
 else
-  # here we know it's empty...
-cond-str?.clear()  # raise error if empty
-func-with-cond(user _)  # send empty to function
+  ; here we know it's empty...
+cond-str?.clear()  ; raise error if empty
+func-with-cond(user _)  ; send empty to function
 ```
