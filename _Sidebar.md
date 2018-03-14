@@ -1,22 +1,22 @@
 ### Lumi
 ![Lumi](https://image.freepik.com/free-vector/christmas-background-with-burst-of-snowflakes_1048-4336.jpg)
 
-**[Home](https://github.com/meircif/mr-dev/wiki)**
+**[Home](https://github.com/meircif/lumi-lang/wiki)**
 
-**[[MR Language Goals and Features]]**  
-_[[MR Syntax]]_  
+**[[Lumi Language Goals and Features]]**  
+_[[Lumi Syntax]]_  
 _[[Memory Management]]_  
 _[[Type system]]_  
 _[[Thread Safety]]_
 
-[[Compiling MR Code]]
+[[Compiling Lumi Code]]
 
 Temporary features:
-[[MR0|MR0-Features]]
-[[MR1|MR1-Features]]
-[[MR2|MR2-Features]]
-[[MR3|MR3-Features]]
-[[MR4|MR4-Features]]
+[[TL0|TL0-Features]]
+[[TL1|TL1-Features]]
+[[TL2|TL2-Features]]
+[[TL3|TL3-Features]]
+[[TL4|TL4-Features]]
 
 ***
 
