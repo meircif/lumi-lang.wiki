@@ -1,4 +1,4 @@
-Memory should be managed correctly to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #1, to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #2 - it should be done as efficiently as possible, and to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #3 - it should be flexible.
+Memory should be managed correctly to reach [[Lumi goal|Lumi-Language-Goals-and-Features#prioritized-goals]] #1, to reach [[Lumi goal|Lumi-Language-Goals-and-Features#prioritized-goals]] #2 - it should be done as efficiently as possible, and to reach [[Lumi goal|Lumi-Language-Goals-and-Features#prioritized-goals]] #3 - it should be flexible.
 
 This is done by combining 3 forms of managing - allowing easy trade-off between flexibility and performance by the user:
 1. [[No performance overhead - compile time only reference managing|Memory-management#no-performance-overhead---compile-time-only-reference-managing]]
@@ -8,7 +8,7 @@ This is done by combining 3 forms of managing - allowing easy trade-off between 
 _Below is a non-final suggestion to implement this, it will probably be developed further over time._
 
 ## No performance overhead - compile time only reference managing
-MR will allow performance free reference managing that will be done only in compile time.
+Lumi will allow performance free reference managing that will be done only in compile time.
 
 Every reference has a single "owner" entity - which is another object or a stack block.
 When an owner is destroyed it automatically destroys the referenced object, unless the ownership was moved to another entity.
@@ -23,7 +23,7 @@ owning-func(owner some-string)  # move ownership, cannot be used anymore
 ```
 
 ## More flexible reference managing - with a small performance cost
-MR will allow more complex and flexible reference managing that come with a small and predictable performance cost.
+Lumi will allow more complex and flexible reference managing that come with a small and predictable performance cost.
 
 Same as [[the first|Memory-management#no-performance-overhead---compile-time-only-reference-managing]] with the addition of weak references.
 To allow this the owner should be declared as "managed". It will work the same way as a regular owner, plus that it can now give "weak" references to any other entity without limitations. Weak references will automatically test that
@@ -41,7 +41,7 @@ owning-func(managed some-string)  # move ownership
 ```
 
 ## Maximum flexibility - but with performance issues
-MR will allow declaring a reference as garbage-collected, which will allow passing references freely without limitation. The memory will only be cleared when all "strong" references are destroyed. The garbage-collector must check and remove reference loops to avoid memory leaks.
+Lumi will allow declaring a reference as garbage-collected, which will allow passing references freely without limitation. The memory will only be cleared when all "strong" references are destroyed. The garbage-collector must check and remove reference loops to avoid memory leaks.
 
 To allow this a reference should be declared as "shared". This reference can then be passed to other "shared", "user" or "weak" references.
 
