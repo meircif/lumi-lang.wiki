@@ -1,4 +1,4 @@
-Running threads should be safe to reach [[MR goal|MR-Language-Goals-and-Features#prioritized-goals]] #1, therefore the compiler will enforce it.
+Running threads should be safe to reach [[Lumi goal|Lumi-Language-Goals-and-Features#prioritized-goals]] #1, therefore the compiler will enforce it.
 
 _This page explains a first suggestion to implement this._
 
