@@ -15,21 +15,21 @@ This is the most basic, simple and efficient typing style.
 
 Static structures are declared using the `struct` keyword:
 ```
-## Static structure example.
+~~~ Static structure example. ~~~
 struct Example-struct
-  # may contain variables and references
+  ; may contain variables and references
   var Int integer-variable
   user String string-reference
 
-  # may contain method declarations, the implementation can come later...
+  ; may contain method declarations, the implementation can come later...
   func method(copy Int num)
   
-  # may contain global members
+  ; may contain global members
   const Int GLOBAL-CONSTANT(12)
   global var Int global-variable
   global func global-function(copy Int num)
 
-  # methods implementation, use "self" and "global" to access instance and global members respectively
+  ; methods implementation, use "self" and "global" to access instance and global members respectively
   func method(copy Int num)
     self.integer-variable := num + global.GLOBAL-CONSTANT
     global.global-variable := num
@@ -37,23 +37,24 @@ struct Example-struct
   func global-function(copy Int num)
     global.global-variable := num
 
-## A static structure that extends other structures.
-## It contains all members from all extended structures.
-## *In case of a diamond extension - the memory is duplicated.
+~~~ A static structure that extends other structures.
+It contains all members from all extended structures.
+* In case of a diamond extension - the memory is duplicated.
+~~~
 struct Extending-struct(Example-struct, Other-struct)
-  # more members can be added
+  ; more members can be added
   var Int additional-field
 
-  # can override methods of extended structures, but not fields
+  ; can override methods of extended structures, but not fields
   func method(copy Int num)
     self.additional-field := num
-    Example-struct.method(copy num)  # call overridden method
+    Example-struct.method(copy num)  ; call overridden method
 
-# Dispatch is static
+; Dispatch is static
 var Extending-struct extending-struct
 user Example-struct base-struct(extending-struct)
-extending-struct.method(copy 4)  # will call Extending-struct.method
-base-struct.method(copy 4)  # will call Example-struct.method
+extending-struct.method(copy 4)  ; will call Extending-struct.method
+base-struct.method(copy 4)  ; will call Example-struct.method
 ```
 
 ## Dynamic Interfaces
@@ -61,27 +62,27 @@ Dynamic interfaces are the basics of dynamic dispatch in MR.
 
 Dynamic interfaces are declared using the `dynamic` keyword:
 ```
-## Dynamic interface example
+~~~ Dynamic interface example ~~~
 dynamic Example-dynamic
-  # may contain dynamic methods
+  ; may contain dynamic methods
   func dynamic-func(copy Int num)
 
-  # usually dynamic interfaces will only contain dynamic methods,
-  # but it may contain any other member except static fields:
+  ; usually dynamic interfaces will only contain dynamic methods,
+  ; but it may contain any other member except static fields:
   var Int dynamic-variable
   static func static-method()
-  # and global members as in static structures
+  ; and global members as in static structures
 
-# Types can now implement this interface retroactively:
+; Types can now implement this interface retroactively:
 implement Example-dynamic for Example-struct
-  # all dynamic methods must be implemented
+  ; all dynamic methods must be implemented
   func dynamic-func(copy Int num)
     self.integer-variable := num
 
-  # all dynamic fields must be set with values
+  ; all dynamic fields must be set with values
   var Int dynamic-variable(global.GLOBAL-CONSTANT)
 
-# The dispatch is dynamic
+; The dispatch is dynamic
 var Example-struct example-struct
 user Example-dynamic example-dynamic(example-struct)
 example-dynamic.dynamic-func(copy 5)
@@ -95,13 +96,13 @@ Sometimes binding together Static Structures and Dynamic Interfaces is needed.
 
 The simple way to do this is using the built-in `Bind` type:
 ```
-# a reference to a type that both extends "Example-struct" and implements "Example-dynamic"
+; a reference to a type that both extends "Example-struct" and implements "Example-dynamic"
 user Bind{Example-struct:Example-dynamic} mixed-reference
 ```
 Another way is to declared a type as a mix in its definition using the `class` keyword:
 ```
 class Mixed-type
-  # every member must specify whether it is static or dynamic
+  ; every member must specify whether it is static or dynamic
   static var Int static-field
   dynamic func dynamic-func(copy Int num)
 ```
@@ -114,9 +115,9 @@ For some memory optimization scenarios, it is better if a dynamic reference will
 
 This can be done using the built-in `Embed` type:
 ```
-# An "Example-struct" structure with "Example-dynamic" reference embedded inside it
+; An "Example-struct" structure with "Example-dynamic" reference embedded inside it
 var Embed{Example-struct:Example-dynamic} embedded-variable
-# A "Mixed-type" static structure with a reference to its dynamic structure embedded inside
+; A "Mixed-type" static structure with a reference to its dynamic structure embedded inside
 var Embed{Mixed-type} embedded-mixed-variable
 ```
 
@@ -127,7 +128,7 @@ struct Parametrized-type{Int SIZE:Type Generic}
   var Generic parametrized-typed-variable
   var Buffer{SIZE} parametrized-sized-variable
 
-# For each usage of the parametrized-type a new type will be automatically generated
+; For each usage of the parametrized-type a new type will be automatically generated
 var Parametrized-type{8:Int} specific-variable
 ```
 Any type can be parametrized.
