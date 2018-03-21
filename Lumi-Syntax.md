@@ -54,13 +54,13 @@ struct Complex
     out-str.append(copy ' ')
     var String{128} imaginary-str
     if self.imaginary > 0
-        self.imaginary.str(user imaginary-str)
+      self.imaginary.str(user imaginary-str)
     else
-        (-self.imaginary).str(user imaginary-str)
+      (-self.imaginary).str(user imaginary-str)
     out-str.concat(user imaginary-str)
     out-str.append(copy 'i')
 
-main func(user Array{String} argv)
+main
   var Complex complex
   complex.real := 5
   complex.imaginary := 3
