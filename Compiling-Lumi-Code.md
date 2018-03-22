@@ -13,6 +13,9 @@ tl4-compiler hello.c hello.4.lm
 
 # compiling the C code as an executable
 $CC hello.c TL4/lumi.4.c -ITL4 -o hello
+
+# compiling C code that tests `hello-module` module
+tl4-compiler -t hello-module hello-test.c hello.4.lm hello-test.4.lm
 ```
 ## "lumi" command - compiling Lumi and C in one command
 The `lumi` command compiles an executable directly from Lumi code, by running Lumi compiler and C compiler one after another.
@@ -33,7 +36,7 @@ For C linking purposes `lumi` command needs to know the `lumi-lang` repository p
 1. configuring it with `LUMIPATH` environment variable
 1. running `lumi` with flag `-p <path>` (this will override `LUMIPATH` environment variable)
 
-Notes:
+### Notes
 * `lumi` uses the `CC` environment variable to determine the C compiler, using `gcc` if not exists
 * `lumi` assumes the TL compiler is already compiled and is in `PATH`
 * `lumi` supports all TL version from TL0 to TL4
