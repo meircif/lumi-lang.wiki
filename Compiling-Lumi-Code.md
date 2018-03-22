@@ -30,6 +30,8 @@ From now on, `lumi` can be used:
 # Compiles "hello.c" and "hello" executable in one command
 lumi hello.4.lm
 ```
+Run `lumi -h` for help.
+
 ### LUMIPATH
 For C linking purposes `lumi` command needs to know the `lumi-lang` repository path. This can be given by one of:
 1. running `lumi` command inside the repository root directory
