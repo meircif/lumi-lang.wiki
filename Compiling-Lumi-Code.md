@@ -22,7 +22,7 @@ The `lumi` command compiles an executable directly from Lumi code, by running Lu
 
 To build `lumi`, run:
 ```sh
-$CC lumi.c TL4/lumi.4.c -ITL3 -o lumi
+$CC lumi.c TL4/lumi.4.c -ITL4 -o lumi
 ```
 
 From now on, `lumi` can be used:
