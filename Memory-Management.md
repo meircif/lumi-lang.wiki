@@ -45,7 +45,7 @@ Lumi will allow declaring a reference as garbage-collected, which will allow pas
 
 To allow this a reference should be declared as "shared". This reference can then be passed to other "shared", "user" or "weak" references.
 
-Implementing a garbage-collector has a significant and unpredicted performance cost, but some MR users may be willing to pay it in some sections of their project where performance is less important.
+Implementing a garbage-collector has a significant and unpredicted performance cost, but some Lumi users may be willing to pay it in some sections of their project where performance is less important.
 ```
 shared String some-string(String.new(""))  ; new shared reference
 shared-func(shared some-string)  ; copy shared reference
