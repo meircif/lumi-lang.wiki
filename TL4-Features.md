@@ -28,7 +28,7 @@ First "full" and "safe" compiler - all features to easily write a module, (almos
     ```
 1. For-each loop: `for [value] in [iterator]`, an iterator is a number, string, array, or any type with functions `has()->(Bool)`, `get()->([type])` and `next()`, [value] should be a variable of type [type]
 1. Complex members
-1. Change documentation to start end end with `~~~`, comment line symbol to be `;` and comment block to start with `[;` and end with `;]`
+1. Change documentation to start and end with `~~~`, comment line symbol to be `;` and comment block to start with `[;` and end with `;]`
 1. Verbose run-time errors, can raise with message: `raise [string expression]`
 1. Multi-line strings: 
     ```
