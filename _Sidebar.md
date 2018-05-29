@@ -1,9 +1,11 @@
 ### Lumi
 ![Lumi](https://image.freepik.com/free-vector/christmas-background-with-burst-of-snowflakes_1048-4336.jpg)
 
-**[Home](https://github.com/meircif/lumi-lang/wiki)**
+**[Wiki Home](https://github.com/meircif/lumi-lang/wiki)**
 
-Temporary features:  
+**[Lumi Documentation](http://lumi-lang.readthedocs.io/en/latest/)**
+
+### Temporary features
 [[TL0|TL0-Features]]  
 [[TL1|TL1-Features]]  
 [[TL2|TL2-Features]]  
