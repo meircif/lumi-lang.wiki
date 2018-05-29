@@ -3,22 +3,14 @@ Welcome to the **lumi-lang** repository Wiki!
 
 This repository is for developing the Lumi language syntax and compilers.
 
-## The Lumi Language
-See [[Lumi Language Goals and Features]] and [[Lumi Syntax]] to understand Lumi language.
-
-Lumi files use `.lm` extension.
-
-"Lumi" was chosen because:
-* "Lumi" is an abbreviation for "Illuminating", which is clearly a good thing. (and the meaning of my name "Meir" in Hebrew)
-* "Lumi" means "snow" in Finnish, which is bright, light, handy, flexible, strong and fun. (and I like snow)
-* "Lumi" is short and fun to say.
+This Wiki is for information on contributing to Lumi, see [docs](http://lumi-lang.readthedocs.io/en/latest/) for Lumi language documentation.
 
 ## How can I help?
 Chose your difficulty:
 ### easy
-Review this Wiki and notify me on any problem, question or suggestion you have about the concepts or the syntax of the language.
+Review the [docs](http://lumi-lang.readthedocs.io/en/latest/) and notify me on any problem, question or suggestion you have about the concepts or the syntax of the language.
 ### medium
-Add a standard library using the latest [[Temporary Lumi 4 (TL4) Syntax|Lumi-Syntax]].
+Add a standard library using the latest [Temporary Lumi 4 (TL4) Syntax](http://lumi-lang.readthedocs.io/en/latest/general-syntax.html).
 ### hard
 Review or add features to the future [[Temporary Lumi 5 (TL5) compiler|TL5-features]].
 
@@ -44,6 +36,3 @@ The iteration will roughly be:
 1. [[TL3 Features]]
 1. [[TL4 Features]]
 1. [[TL5 Features]]
-
-## Using Lumi
-See [[Compiling Lumi Code]] to learn how to compile the Lumi compiler and use it to compile Lumi code.
