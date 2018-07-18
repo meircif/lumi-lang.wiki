@@ -1,5 +1,6 @@
 Candidate for first official Lumi compiler
 
+1. implement methods outside of class
 1. support static memory management
 1. better C interface
 1. Python interface
