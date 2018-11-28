@@ -2,6 +2,7 @@ Candidate for first official Lumi compiler
 
 1. implement methods outside of class
 1. support static memory management
+1. fix slice memory bug
 1. better C interface
 1. Python interface
 1. support `Byte` and `Buffer`
