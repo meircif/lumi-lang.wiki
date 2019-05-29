@@ -3,12 +3,13 @@ Candidate for first official Lumi compiler
 done:
 1. implement methods outside of class
 1. support static memory management
-1. Conditional References
+1. conditional references
+1. efficient slices
 
 todo:
-1. fix user to field bug
-1. fix slice memory bug
+1. allow sequence vars
 1. full memory implementation
+1. simpler strings
 1. better C interface
 1. Python interface
 1. support `Byte` and `Buffer`
