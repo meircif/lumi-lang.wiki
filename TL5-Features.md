@@ -7,8 +7,9 @@ done:
 1. efficient slices
 
 todo:
-1. simpler strings
+
 1. full memory implementation
+1. `valgrind --leak-check=full --error-exitcode=1`
 1. better C interface
 1. Python interface
 1. support `Byte` and `Buffer`
