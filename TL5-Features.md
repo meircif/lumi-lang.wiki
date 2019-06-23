@@ -5,6 +5,7 @@ done:
 1. support static memory management
 1. conditional references
 1. efficient slices
+1. switch operator `:=:`
 
 todo:
 
