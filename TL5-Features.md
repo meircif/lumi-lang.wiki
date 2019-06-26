@@ -9,6 +9,7 @@ done:
 
 todo:
 
+1. disallow variables not in scope, fix loop owner pass
 1. full `!` implementation
 1. better C interface
 1. Python interface
