@@ -9,7 +9,7 @@ done:
 
 todo:
 
-1. disallow variables not in scope, fix loop owner pass, fix constructor conditional init, make new owner
+1. fix memory management
 1. full `!` implementation
 1. better C interface
 1. Python interface
