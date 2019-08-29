@@ -9,6 +9,7 @@ done:
 1. full `!` implementation
 1. better error handling
 1. better loops
+1. embed lumi.c into generated C file
 
 todo:
 
