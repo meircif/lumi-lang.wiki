@@ -3,15 +3,39 @@ Welcome to the **lumi-lang** repository Wiki!
 
 This repository is for developing the Lumi language syntax and compilers.
 
-This Wiki is for information on contributing to Lumi, see [docs](http://lumi-lang.readthedocs.io/en/latest/) for Lumi language documentation.
+This Wiki is for information on contributing to Lumi, see
+[docs](http://lumi-lang.readthedocs.io/en/latest/) for Lumi language documentation.
+
+## Development Environment Setup
+* It's recommended to develop Lumi in a Unix-like environment - preferably a Linux machine,
+  because the tests scripts are currently based on Unix shell-scripts
+
+* For Lumi syntax highlighting it's recommended to use [Atom](https://atom.io)
+  editor with [language-lumi](https://atom.io/packages/language-lumi) package
+  installed
+
+* Lumi repository requires commits to it to be
+  [verified by GitHub](https://help.github.com/en/articles/about-commit-signature-verification) -
+  make sure this is configured for your GitHub user
+
+* Install the packages listed in [packages.txt](https://github.com/meircif/lumi-lang/blob/master/packages.txt),
+  may be done using a package manager such as `apt`
+
+* Clone [Lumi repository](https://github.com/meircif/lumi-lang) into your environment and go to its root directory
+
+* Install python dependencies by running `pip3 install -r docs/requirements.txt`
+
+* Run `.\test.sh`, this shell-script will run all Lumi development tests
+
+* If the test script succeeds your environment is properly setup - happy coding :smiley:
 
 ## How can I help?
 Chose your difficulty:
-### easy
+### Easy
 Review the [docs](http://lumi-lang.readthedocs.io/en/latest/) and notify me on any problem, question or suggestion you have about the concepts or the syntax of the language.
-### medium
+### Medium
 Add a standard library using the latest [Temporary Lumi 4 (TL4) Syntax](http://lumi-lang.readthedocs.io/en/latest/general-syntax.html).
-### hard
+### Hard
 Review or add features to the future [[Temporary Lumi 5 (TL5) compiler|TL5-features]].
 
 ## Compiler developing process
