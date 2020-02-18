@@ -11,11 +11,11 @@ done:
 1. better loops
 1. embed lumi.c into generated C file
 1. better C interface
-cleanup method (destructor)
+1. cleanup method (destructor)
+1. support `Byte` and `Buffer`
 
 todo:
 
-1. support `Byte` and `Buffer`
 1. dynamic interfaces
 1. better model system
 1. Python interface
