@@ -13,6 +13,7 @@ done:
 1. better C interface
 1. cleanup method (destructor)
 1. support `Byte` and `Buffer`
+1. integer range support: `Int{min:max}`
 
 todo:
 
@@ -20,5 +21,4 @@ todo:
 1. better model system
 1. Python interface
 1. type global variables and constants
-1. static `Int` parameter types?
 1. some planned final syntax that is not supported yet...
