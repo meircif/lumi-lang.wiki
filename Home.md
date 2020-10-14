@@ -34,7 +34,7 @@ Chose your difficulty:
 ### Easy
 Review the [docs](http://lumi-lang.readthedocs.io/en/latest/) and notify me on any problem, question or suggestion you have about the concepts or the syntax of the language.
 ### Medium
-Add a standard library using the latest [Temporary Lumi 4 (TL4) Syntax](http://lumi-lang.readthedocs.io/en/latest/general-syntax.html).
+Add features to the Lumi [[standard library|Standard-Library]].
 ### Hard
 Review or add features to the future [[Temporary Lumi 5 (TL5) compiler|TL5-features]].
 
