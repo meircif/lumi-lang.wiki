@@ -5,7 +5,7 @@
 
 **[Lumi Documentation](http://lumi-lang.readthedocs.io/en/latest/)**
 
-[[Standard Library|Adding-a-new-module-to-the-standard-library]]
+[[Standard Library|Standard-Library]]
 
 ### Temporary features
 [[TL0|TL0-Features]]  
