@@ -22,5 +22,10 @@ todo:
 1. ref/deref (primitive references, copy structs, ...)
 1. better model system
 1. Python interface
+
+optional:
+
 1. type global variables and constants
+1. array methods
+1. String enforce correct Unicode
 1. some planned final syntax that is not supported yet...
