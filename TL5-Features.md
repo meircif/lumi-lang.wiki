@@ -15,10 +15,10 @@ done:
 1. support `Byte` and `Buffer`
 1. integer range support: `Int{min:max}`
 1. dynamic interfaces
+1. simple array/buffer/string
 
 todo:
 
-1. simple array/buffer/string
 1. ref/deref (primitive references, copy structs, ...)
 1. better model system
 1. Python interface
