@@ -21,6 +21,7 @@ todo:
 
 1. ref/deref (primitive references, copy structs, ...)
 1. better model system
+1. compile to library
 1. Python interface
 
 optional:
