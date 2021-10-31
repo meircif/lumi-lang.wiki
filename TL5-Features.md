@@ -16,10 +16,10 @@ done:
 1. integer range support: `Int{min:max}`
 1. dynamic interfaces
 1. simple array/buffer/string
+1. primitive references
 
 todo:
 
-1. ref/deref (primitive references, copy structs, ...)
 1. better model system
 1. compile to library
 1. Python interface
