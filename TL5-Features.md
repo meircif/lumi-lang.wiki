@@ -17,11 +17,11 @@ done:
 1. dynamic interfaces
 1. simple array/buffer/string
 1. primitive references
+1. compile to library
 
 todo:
 
 1. better model system
-1. compile to library
 1. Python interface
 
 optional:
